@@ -261,6 +261,9 @@
 }
 .tableau-defilant {
   overflow-x: auto;
+  /* Le tableau défile dans son cadre sans élargir la page (y compris les textes masqués en position absolue) */
+  position: relative;
+  contain: inline-size;
 }
 .tableau {
   width: 100%;
@@ -275,4 +278,10 @@
 .tableau thead th {
   font-size: var(--mv-taille-s);
   color: var(--mv-gris);
+}
+.liens-rapports {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: var(--mv-taille-s);
 }

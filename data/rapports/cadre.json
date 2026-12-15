@@ -1,0 +1,216 @@
+{
+  "_note": "Textes de cadrage des rapports 1 à 4 (introductions, titres de pages, notes, méthode). Rédigés par nous à partir des prototypes, à valider par Motival. {P} = prénom, {nom} = prénom et nom, accords {il} {lui} {le} + dictionnaire de féminisation. Version « candidat » : textes adressés à la personne.",
+  "commun": {
+    "prototype": "Prototype — scores non étalonnés",
+    "demo": "Démonstration — profil fictif",
+    "sommaire": "Ce que contient ce rapport",
+    "introduction": "Introduction",
+    "aPropos": "À propos",
+    "methode": "Méthode",
+    "partie": "Partie",
+    "passeLe": "Questionnaire terminé le",
+    "versionCandidat": "Version remise à la personne",
+    "versionRecruteur": "Version consultant / recruteur",
+    "decisionHumaine": "Ce rapport est une aide au dialogue : il ne décide de rien. Toute décision reste humaine (AI Act, RGPD) et se prend après un entretien."
+  },
+  "personnalite": {
+    "titre": "Profil de personnalité",
+    "sousTitre": "Analyse complète",
+    "intro": {
+      "recruteur": [
+        "Ce rapport s'appuie sur les réponses de {nom} au questionnaire de personnalité. Il décrit sa manière habituelle de se comporter en situation professionnelle et les comportements qu'{il} a le plus de chances d'adopter.",
+        "Trois précautions de lecture. Un profil se lit toujours au regard du poste et de l'environnement de travail : aucun trait n'est bon ou mauvais en soi. Le rapport reflète la perception que la personne a d'elle-même ; il gagne à être confronté à des faits lors d'un entretien. Enfin, ce prototype n'est pas encore étalonné : les notes sont indicatives."
+      ],
+      "candidat": [
+        "Ce rapport s'appuie sur vos réponses au questionnaire de personnalité. Il décrit votre manière habituelle d'agir au travail, telle que vous la percevez.",
+        "Aucun trait n'est bon ou mauvais en soi : tout dépend du poste, de l'équipe et du contexte. Servez-vous de ce rapport comme d'un point de départ pour échanger avec votre consultant ou consultante Motival. Ce prototype n'est pas encore étalonné : les notes sont indicatives."
+      ]
+    },
+    "sommaire": ["Conditions de passation", "Style de personnalité", "Profil radar", "Synthèse du profil", "Analyse approfondie", "Analyse par traits", "Carte des talents", "Points d'alerte"],
+    "sommaireCandidat": ["Conditions de passation", "Style de personnalité", "Profil radar", "Synthèse du profil", "Analyse approfondie", "Analyse par traits", "Carte des talents"],
+    "pages": {
+      "conditions": ["Conditions de passation", "Comment le questionnaire a été rempli"],
+      "style": ["Style de personnalité", "La façon dont {P} se présente aux autres"],
+      "radar": ["Profil radar", "Les 20 traits en un coup d'œil"],
+      "synthese": ["Synthèse du profil", "Talents et points de vigilance"],
+      "syntheseCandidat": ["Synthèse du profil", "Vos talents et vos pistes de progrès"],
+      "analyse": ["Analyse approfondie", "Le profil raconté"],
+      "traits": ["Analyse par traits", "Les 20 traits regroupés en 5 familles"],
+      "talents": ["Carte des talents", "15 comportements professionnels"],
+      "alertes": ["Points d'alerte", "Analyse des facteurs de risque"]
+    },
+    "duree": "Durée",
+    "dureeNote": "Durée habituelle : 6 à 10 minutes.",
+    "spontaneite": "Spontanéité",
+    "spontaneiteNote": "Part des réponses données rapidement.",
+    "modes": [["reflechi", "Réponses réfléchies", "Plus de 6 secondes en moyenne"], ["spontane", "Réponses spontanées", "Entre 2,5 et 6 secondes"], ["reflexe", "Réponses réflexes", "Moins de 2,5 secondes"]],
+    "modesNote": "Nombre de traits concernés.",
+    "modesLecture": "Un trait répondu de façon réflexe correspond généralement à une tendance profonde et stable. Un trait répondu de façon réfléchie traduit plutôt un comportement que la personne ajuste selon le contexte.",
+    "styleDominant": "Style dominant",
+    "styleNote": "La roue croise deux axes : le rythme (affirmé ou posé) et l'orientation (vers les personnes ou vers les tâches). Le centre correspond à un profil polyvalent, sans style dominant.",
+    "niveaux": [["1 à 4", "Peu mobilisé", "Comportements que la personne adopte rarement."], ["5 et 6", "Mobilisable", "Comportements adoptés si la situation l'exige."], ["7 à 10", "Naturel", "Comportements adoptés dans presque toutes les situations."]],
+    "talents": "Talents",
+    "vigilance": "Points de vigilance",
+    "pistes": "Pistes de progrès",
+    "aucunTalent": "Aucun trait n'atteint 7 : un profil équilibré, sans comportement dominant.",
+    "aucuneVigilance": "Aucun point de vigilance marqué.",
+    "modeReflexe": "trait répondu de façon réflexe, plutôt stable",
+    "modeReflechi": "trait répondu de façon réfléchie, plutôt ajusté au contexte",
+    "talentsNote": "Chaque comportement combine deux ou trois traits. Une fois l'outil étalonné, les niveaux correspondront à des tranches de la population (par exemple « Signature » pour les 10 % les plus marqués).",
+    "alertesColonnes": ["Facteur de risque", "Faible", "Modéré", "Élevé"],
+    "alertesLegende": [["Faible", "Environ 75 % des personnes. Pas de vigilance particulière."], ["Modéré", "Environ 20 % des personnes. À garder en tête."], ["Élevé", "Environ 5 % des personnes. Demande une attention particulière, à explorer en entretien."]],
+    "methode": [
+      "Le questionnaire présente 70 paires d'affirmations. Pour chaque paire, la personne choisit celle qui lui ressemble le plus, les deux, ou aucune. Ce format en choix forcé limite les réponses flatteuses. Les 20 traits correspondent à 20 facettes du modèle des cinq grands facteurs de personnalité (Big Five), chacun mesuré par 7 comparaisons.",
+      "Les affirmations proviennent de l'International Personality Item Pool (IPIP-NEO, domaine public), dans la traduction française du projet open source b5-johnson-120 (licence MIT), adaptée au contexte professionnel. Les textes du rapport sont rédigés pour Motival et assemblés à partir des scores, selon des règles fixes : aucun texte n'est généré librement.",
+      "Limites du prototype. Les notes de 1 à 10 reposent sur une norme provisoire. Un étalonnage sur 300 à 500 personnes, puis une validation par un psychométricien, sont nécessaires avant tout usage en recrutement."
+    ]
+  },
+  "comportements": {
+    "titre": "Comportements clés",
+    "sousTitre": "Profil de personnalité",
+    "intro": {
+      "recruteur": [
+        "Chaque comportement clé croise deux traits de personnalité. Leur combinaison place {P} dans l'une des quatre cases d'une matrice, chacune décrivant une façon typique d'agir.",
+        "Pour chaque comportement, le rapport présente la case de la personne, ce qui caractérise ce comportement au quotidien, puis ce qui peut se produire à l'excès ou sous stress. Une note de 6 ou plus sur un trait compte comme élevée."
+      ],
+      "candidat": [
+        "Chaque comportement clé croise deux de vos traits de personnalité. Leur combinaison vous place dans l'une des quatre cases d'une matrice, chacune décrivant une façon typique d'agir.",
+        "Pour chaque comportement, vous trouverez ce qui le caractérise au quotidien, puis ce qui peut se produire à l'excès ou sous stress. Une note de 6 ou plus sur un trait compte comme élevée."
+      ]
+    },
+    "lire": "Lire les comportements clés",
+    "comprendre": "Comprendre ce comportement",
+    "exces": "À l'excès ou sous stress",
+    "methode": [
+      "Chaque matrice croise deux des 20 traits du questionnaire de personnalité. Un trait noté 6 ou plus est considéré comme élevé ; la case retenue dépend donc uniquement des deux notes.",
+      "Les portraits et les listes sont rédigés pour Motival et choisis selon la case, sans génération libre. Ils décrivent des tendances, pas des aptitudes : ils se vérifient en entretien, à partir d'exemples concrets."
+    ]
+  },
+  "motivations": {
+    "titre": "Profil de motivations",
+    "sousTitre": "Ce qui donne de l'énergie au travail",
+    "intro": {
+      "recruteur": [
+        "Ce rapport décrit ce qui donne de l'énergie à {nom} au travail : les activités qui l'attirent, sa façon de travailler, le cadre qui lui convient et ce qui donne du sens à son engagement.",
+        "Les motivations ne disent pas ce qu'une personne sait faire, mais ce qui l'engage dans la durée. Les scores sont relatifs : ils comparent les leviers de la personne entre eux. Un levier bas n'est pas un défaut, c'est un moteur moins puissant que les autres. Ce prototype n'est pas encore étalonné : les notes sont indicatives."
+      ],
+      "candidat": [
+        "Ce rapport décrit ce qui vous donne de l'énergie au travail : les activités qui vous attirent, votre façon de travailler, le cadre qui vous convient et ce qui donne du sens à votre engagement.",
+        "Les scores comparent vos leviers entre eux : un levier bas n'est pas un défaut, c'est un moteur moins puissant que les autres. Ce prototype n'est pas encore étalonné : les notes sont indicatives."
+      ]
+    },
+    "sommaire": ["Moteurs principaux", "Aperçu du profil", "Ce qui l'attire", "Sa façon de travailler et son cadre", "Ce qui donne du sens", "Ce qui l'énergise", "Le manager idéal", "Pour que ça marche", "Culture d'entreprise", "Questions d'entretien"],
+    "pages": {
+      "moteurs": ["Moteurs principaux", "Les 20 leviers de motivation"],
+      "apercu": ["Aperçu du profil", "L'essentiel en une page"],
+      "attire": ["Ce qui l'attire", "Les activités qui lui donnent de l'énergie"],
+      "facon": ["Sa façon de travailler et son cadre", "Dans quelles conditions {P} donne le meilleur"],
+      "sens": ["Ce qui donne du sens", "Pourquoi {P} s'investit"],
+      "energise": ["Ce qui l'énergise", "9 activités en 3 pôles"],
+      "manager": ["Le manager idéal", "Le style de management qui motive le plus {P}"],
+      "marche": ["Pour que ça marche", "Conseils pour engager durablement"],
+      "culture": ["Culture d'entreprise", "L'environnement dans lequel {P} s'épanouit"],
+      "questions": ["Questions d'entretien", "Pour vérifier les moteurs principaux"]
+    },
+    "moteurN": "Moteur n° ",
+    "orientation": "Orientation",
+    "stabilite": "Stabilité",
+    "dynamisme": "Dynamisme",
+    "orientationTextes": [
+      "{P} privilégie la stabilité : un cadre prévisible, des repères solides et un rythme régulier entretiennent son engagement.",
+      "{P} combine besoin de stabilité et goût du mouvement : un cadre clair avec des occasions de changement lui convient.",
+      "{P} privilégie le dynamisme : le mouvement, la nouveauté et les défis entretiennent son engagement."
+    ],
+    "activitesTitre": "Activités qui l'énergisent",
+    "managementTitre": "Management attendu",
+    "cultureTitre": "Culture d'entreprise préférée",
+    "activitesNote": "Les pourcentages répartissent 100 % d'énergie entre les 9 activités, à partir des leviers qui les composent.",
+    "plusMotivant": "Style le plus motivant",
+    "complementaire": "Style complémentaire",
+    "moinsAdapte": "Le style le moins adapté :",
+    "aConfier": "Tâches à lui confier",
+    "aLimiter": "Situations à limiter",
+    "moinsMoteurs": "Leviers les moins moteurs",
+    "moinsMoteursNote": "Utiles à connaître : les activer ne suffira pas à motiver.",
+    "vigilance": "Points de vigilance",
+    "cultureRecherchee": "Culture recherchée",
+    "moinsAttirante": "Moins attirante :",
+    "grilleQuestion": ["Exemple concret et récent", "Énergie visible dans le récit", "Réponse générale, sans exemple", "Motivation contredite par les faits"],
+    "niveauxLevier": ["Moteur secondaire", "Moteur d'appoint", "Moteur principal"],
+    "methode": [
+      "Le questionnaire présente 90 paires de situations de travail. Pour chacune, la personne indique laquelle la motiverait le plus, et à quel point (nettement ou plutôt). Chaque levier apparaît 9 fois, face à des leviers différents. Ce format comparatif limite les réponses « tout est motivant » et fait ressortir une hiérarchie.",
+      "Les 20 leviers s'inspirent de travaux publics sur les motivations et les valeurs au travail (théorie de l'autodétermination, valeurs de Schwartz, ancres de carrière). Les situations et les textes sont rédigés pour Motival et assemblés à partir des scores.",
+      "Limites du prototype. Les scores sont relatifs à la personne et reposent sur une norme provisoire. Un étalonnage puis une validation par un psychométricien sont nécessaires avant tout usage en recrutement."
+    ]
+  },
+  "raisonnement": {
+    "titre": "Potentiel de raisonnement",
+    "sousTitre": "Test de raisonnement",
+    "intro": {
+      "recruteur": [
+        "Ce rapport décrit la façon dont {nom} traite des informations nouvelles : sa capacité à repérer une logique, sa rapidité et sa façon d'aborder un problème.",
+        "Le test est adaptatif : chaque question est choisie en fonction des réponses précédentes, plus difficile après une bonne réponse, plus simple après une erreur. Deux personnes ne voient donc pas les mêmes questions, et la note tient compte de la difficulté des questions réussies. Ce prototype n'est pas encore étalonné : la note est indicative."
+      ],
+      "candidat": [
+        "Ce rapport décrit votre façon de traiter des informations nouvelles : repérer une logique, votre rythme et votre façon d'aborder un problème.",
+        "Le test est adaptatif : chaque question dépend des réponses précédentes. La note tient compte de la difficulté des questions réussies. Elle ne mesure ni vos connaissances ni votre expérience. Ce prototype n'est pas encore étalonné : la note est indicative."
+      ]
+    },
+    "sommaire": ["Potentiel de raisonnement", "Conditions de passation", "Façon d'agir", "Prise de décision", "Style d'apprentissage", "Corrigé"],
+    "pages": {
+      "potentiel": ["Potentiel de raisonnement", "Note de 1 à 10"],
+      "conditions": ["Conditions de passation", "Le parcours du test"],
+      "agir": ["Façon d'agir", "Rapidité et précision face à un problème"],
+      "decision": ["Prise de décision", "Points d'appui et facteurs de risque"],
+      "apprentissage": ["Style d'apprentissage", "Comment {P} apprend le mieux"],
+      "corrige": ["Corrigé", "Les questions posées et leurs réponses"]
+    },
+    "bandes": ["{P} montre un raisonnement qui gagne à s'appuyer sur des consignes claires et des exemples.", "{P} montre une aisance dans la moyenne pour traiter des informations nouvelles.", "{P} montre une grande aisance pour traiter des informations nouvelles et complexes."],
+    "potentielNote": "La note se lit par rapport à une population de référence : 40 % des personnes obtiennent 5 ou 6, 4 % obtiennent 1 ou 10. Elle mesure une aisance à résoudre des problèmes nouveaux à un moment donné ; elle ne mesure ni les connaissances, ni l'expérience, ni la motivation.",
+    "rapidite": "Rapidité",
+    "rapiditeNote": "Temps médian par question (limite : 60 s).",
+    "precision": "Précision",
+    "precisionNote": "Part de bonnes réponses parmi les questions traitées.",
+    "tuiles": [["Bonnes réponses", "sur 12 questions"], ["Passées ou hors délai", "sans réponse validée"], ["Niveau maximal réussi", "sur une échelle de 1 à 5"]],
+    "parcours": "Parcours adaptatif",
+    "parcoursLegende": ["Bonne réponse", "Erreur", "Passée"],
+    "parcoursNote": "Chaque point indique le niveau de difficulté de la question posée.",
+    "axesAgir": ["Rapidité", "Précision"],
+    "axesApprendre": ["Rythme", "Complexité maîtrisée"],
+    "comprendre": "Comprendre ce comportement",
+    "surveiller": "À surveiller",
+    "appuisTitre": "Points d'appui",
+    "risquesTitre": "Facteurs de risque",
+    "appuis": {
+      "fiabilite": "Fiabilité : la plupart des réponses sont justes.",
+      "rapidite": "Rapidité : traite les problèmes en peu de temps.",
+      "complexite": "Complexité : résout des problèmes de niveau 4 ou 5 sur 5.",
+      "perseverance": "Persévérance : a répondu à toutes les questions.",
+      "formes": "Plus à l'aise avec les formes (logique visuelle) qu'avec les nombres.",
+      "nombres": "Plus à l'aise avec les nombres qu'avec les formes (logique visuelle)."
+    },
+    "risques": {
+      "precision": "Précision : une part importante de réponses inexactes ; à vérifier sur des sujets à fort enjeu.",
+      "rythme": "Rythme : a besoin de temps pour trouver la solution, ce qui peut gêner dans l'urgence.",
+      "complexite": "Complexité : à l'aise sur les problèmes simples, moins sur les problèmes à plusieurs règles.",
+      "abandon": "Abandon : plusieurs questions passées ou sans réponse dans le temps imparti."
+    },
+    "aucunAppui": "Pas de point d'appui marqué sur ce test.",
+    "aucunRisque": "Aucun facteur de risque marqué sur ce test.",
+    "enPratique": "En pratique",
+    "pratique": [
+      "{P} peut prendre des décisions rapides sur des sujets nouveaux. Lui laisser de l'autonomie, en gardant un regard sur les détails.",
+      "{P} décide vite. Sur les sujets à fort enjeu, prévoir une relecture ou un temps de vérification.",
+      "{P} décide avec soin. Lui laisser le temps d'analyser et anticiper les échéances.",
+      "{P} décide mieux avec des repères. Donner des consignes claires, des exemples et du temps."
+    ],
+    "accompagner": "Pour l'accompagner",
+    "corrigeEtats": ["réussie", "erreur", "passée"],
+    "niveau": "Niveau",
+    "methode": [
+      "Le test comporte 12 questions de deux types : des tableaux de figures à compléter (logique visuelle) et des suites de nombres. Chaque question est limitée à 60 secondes. Les problèmes sont générés selon 5 niveaux de difficulté, à partir de règles combinées (forme, nombre, remplissage, couleur, progression).",
+      "La note est estimée avec un modèle de réponse à l'item (modèle de Rasch) : après chaque réponse, le niveau de la personne est réévalué et la question suivante est choisie au plus près de ce niveau. La note de 1 à 10 suit une répartition de référence (2, 4, 9, 15, 20, 20, 15, 9, 4 et 2 %).",
+      "Limites du prototype. Les difficultés des questions sont fixées a priori. Il faut les calibrer sur 300 à 500 personnes, puis faire valider le test par un psychométricien, avant tout usage en recrutement."
+    ]
+  }
+}

@@ -44,7 +44,7 @@ export const libelles = {
     "Postes, campagnes et candidats de démonstration. Les résultats sont une aide à la réflexion et à l'entretien : aucune décision automatique.",
   campagnesEnCours: 'Campagnes en cours',
   vivier: 'Vivier de candidats',
-  colonnesVivier: ['Nom', 'Poste actuel', 'Tests terminés'] as const,
+  colonnesVivier: ['Nom', 'Poste actuel', 'Tests terminés', 'Rapports'] as const,
   testsCourts: {
     personnalite: 'Personnalité',
     motivations: 'Motivations',
@@ -59,4 +59,20 @@ export const libelles = {
   page404Titre: 'Page introuvable',
   page404Texte: "Cette page n'existe pas ou a été déplacée.",
   retourAccueil: "Revenir à l'accueil",
+
+  // Rapports A4
+  rapports: {
+    retour: 'Retour',
+    telecharger: 'Télécharger le PDF',
+    aideImpression:
+      'Dans la fenêtre qui s’ouvre, choisissez « Enregistrer au format PDF » comme destination (format A4, marges : aucune).',
+    introuvable: 'Ce rapport n’existe pas.',
+    testNonTermine:
+      'Le test correspondant n’est pas encore terminé : le rapport sera disponible ensuite.',
+    mesRapports: 'Mes rapports',
+    mesRapportsAide: 'Vos rapports au format A4, à consulter ou à télécharger en PDF.',
+    ouvrir: 'Ouvrir',
+    nonDisponible: 'Après le test',
+    rapportsDe: 'Rapports',
+  },
 } as const;

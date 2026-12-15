@@ -1,3 +1,5 @@
+import { Link } from 'react-router';
+import { RAPPORTS } from '../rapports/EcranRapport';
 import { libelles } from '../../../config/libelles';
 import { TESTS } from '../../../donnees/modele';
 import { nomComplet, passationDe } from '../../../donnees/profils';
@@ -60,6 +62,20 @@ export function EspaceRecruteur() {
                           {TESTS.filter((t) => passationDe(donnees, p.id, t)?.etat === 'terminee')
                             .map((t) => libelles.testsCourts[t])
                             .join(' · ')}
+                        </td>
+                        <td>
+                          <ul className="liens-rapports">
+                            {RAPPORTS.filter(
+                              (r) => passationDe(donnees, p.id, r.test)?.etat === 'terminee',
+                            ).map((r) => (
+                              <li key={r.id}>
+                                <Link to={`/rapports/${r.id}/${p.id}`}>
+                                  {r.titre}
+                                  <span className="visuellement-cache"> : {nomComplet(p)}</span>
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
                         </td>
                       </tr>
                     ))}
