@@ -261,7 +261,8 @@
 }
 .tableau-defilant {
   overflow-x: auto;
-  /* Le tableau défile dans son cadre sans élargir la page */
+  /* Le tableau défile dans son cadre sans élargir la page (y compris les textes masqués en position absolue) */
+  position: relative;
   contain: inline-size;
 }
 .tableau {
