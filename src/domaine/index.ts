@@ -1,3 +1,10 @@
-// Domaine : calculs purs (scores, adéquation, normes, assemblage des textes).
-// Les modules personnalité, motivations, raisonnement et adéquation arrivent à l'étape 2.
+// Domaine : calculs purs (scores, adéquation, normes, accords). Aucun accès au navigateur.
 export { borner, noteSur10 } from './notes';
+export * from './commun';
+export * from './referentiels';
+export * from './personnalite';
+export * from './motivations';
+export * from './generateur-raisonnement';
+export * from './raisonnement';
+export * from './adequation';
+export * from './accords';

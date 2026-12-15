@@ -1,0 +1,35 @@
+{
+  "_note": "Paramètres PROVISOIRES (posés a priori, non étalonnés). À remplacer après l'étalonnage sur 300 à 500 personnes et la validation par un psychométricien. Changer la version à chaque modification.",
+  "version": "normes-provisoires-1",
+  "personnalite": {
+    "centre": 5.5,
+    "facteur": 2,
+    "dispersion": 0.45,
+    "tempsMaxMs": 30000,
+    "seuilReflexeMs": 2500,
+    "seuilReflechiMs": 6000,
+    "medianeParDefautMs": 4000,
+    "seuilStylePolyvalent": 0.9,
+    "seuilTraitEleve": 6,
+    "seuilsAlertes": [7, 8.5]
+  },
+  "motivations": {
+    "centre": 5.5,
+    "pente": 2.6,
+    "poidsReponses": [2, 1, -1, -2]
+  },
+  "raisonnement": {
+    "nombreQuestions": 12,
+    "dureeQuestionS": 60,
+    "difficultesNiveaux": [-2, -1, 0, 1, 2],
+    "echelleNote": 1.1,
+    "repartitionNotes": [2, 4, 9, 15, 20, 20, 15, 9, 4, 2],
+    "seuilRapideS": 22,
+    "seuilPrecision": 0.6,
+    "noteNiveauHaut": 6
+  },
+  "adequation": {
+    "poids": { "personnalite": 0.4, "motivations": 0.35, "raisonnement": 0.25 },
+    "seuils": { "forte": 0.75, "intermediaire": 0.55 }
+  }
+}
