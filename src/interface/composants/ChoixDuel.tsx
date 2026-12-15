@@ -4,49 +4,54 @@ export type Choix = 'A' | 'B';
 
 /**
  * Écran coupé en deux : A sur fond bleu, B sur fond blanc, pastille verte « ou » sur la couture.
- * Côte à côte sur ordinateur, l'un sous l'autre sur téléphone. Le clavier (1 / 2, ← / →) sera
- * branché à l'étape 4 ; les deux moitiés sont déjà de vrais boutons, atteignables au Tab.
+ * Côte à côte sur ordinateur, l'un sous l'autre sur téléphone.
+ * - interactif (par défaut) : les deux moitiés sont des boutons ; le clavier est géré par l'écran de test.
+ * - non interactif : simple affichage des deux situations (test de motivations, réponse sur une échelle).
  */
 export function ChoixDuel({
   phraseA,
   phraseB,
   choix,
   onChoisir,
+  interactif = true,
+  indicesClavier = true,
 }: {
   phraseA: string;
   phraseB: string;
-  choix?: Choix | null;
+  choix?: Choix | 'AB' | null;
   onChoisir?: (c: Choix) => void;
+  interactif?: boolean;
+  indicesClavier?: boolean;
 }) {
+  const moitie = (c: Choix, phrase: string) => {
+    const choisi = choix === c || choix === 'AB';
+    const classe = `choix-duel__moitie choix-duel__moitie--${c.toLowerCase()}${choisi ? ' est-choisi' : ''}`;
+    const contenu = (
+      <>
+        <span className="choix-duel__lettre">{c}</span>
+        <span className="choix-duel__phrase">{phrase}</span>
+        {interactif && indicesClavier && (
+          <span className="choix-duel__touche" aria-hidden="true">
+            {c === 'A' ? `← ${libelles.choisir} A` : `${libelles.choisir} B →`}
+          </span>
+        )}
+      </>
+    );
+    return interactif ? (
+      <button type="button" className={classe} aria-pressed={choisi} onClick={() => onChoisir?.(c)}>
+        {contenu}
+      </button>
+    ) : (
+      <div className={`${classe} choix-duel__moitie--statique`}>{contenu}</div>
+    );
+  };
   return (
     <div className="choix-duel">
-      <button
-        type="button"
-        className={`choix-duel__moitie choix-duel__moitie--a${choix === 'A' ? ' est-choisi' : ''}`}
-        aria-pressed={choix === 'A'}
-        onClick={() => onChoisir?.('A')}
-      >
-        <span className="choix-duel__lettre">A</span>
-        <span className="choix-duel__phrase">{phraseA}</span>
-        <span className="choix-duel__touche" aria-hidden="true">
-          ← {libelles.choisir} A
-        </span>
-      </button>
+      {moitie('A', phraseA)}
       <span className="choix-duel__ou" aria-hidden="true">
         {libelles.ou}
       </span>
-      <button
-        type="button"
-        className={`choix-duel__moitie choix-duel__moitie--b${choix === 'B' ? ' est-choisi' : ''}`}
-        aria-pressed={choix === 'B'}
-        onClick={() => onChoisir?.('B')}
-      >
-        <span className="choix-duel__lettre">B</span>
-        <span className="choix-duel__phrase">{phraseB}</span>
-        <span className="choix-duel__touche" aria-hidden="true">
-          {libelles.choisir} B →
-        </span>
-      </button>
+      {moitie('B', phraseB)}
     </div>
   );
 }

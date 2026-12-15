@@ -32,12 +32,12 @@ test('aucun défilement horizontal', async ({ page }) => {
   }
 });
 
-test('« Commencer » mène aux trois tests, au clavier', async ({ page }) => {
+test('« Commencer » mène au parcours candidat, au clavier', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('button', { name: 'Commencer →' }).focus();
   await page.keyboard.press('Enter');
-  await expect(page.locator('#tests')).toBeFocused();
-  await expect(page.getByRole('heading', { name: /Raisonnement/ })).toBeInViewport();
+  await expect(page.getByRole('heading', { level: 1, name: 'Faisons connaissance' })).toBeVisible();
+  await expect(page.getByLabel('Prénom')).toBeVisible();
 });
 
 test('une adresse inconnue affiche la page introuvable', async ({ page }) => {
