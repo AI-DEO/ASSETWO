@@ -10,6 +10,7 @@ import pairesMotivationsJson from '../../data/motivations/paires.json';
 import rapportsMotivationsJson from '../../data/motivations/rapports.json';
 import textesRaisonnementJson from '../../data/raisonnement/textes.json';
 import postesTypesJson from '../../data/adequation/postes-types.json';
+import postesAgricolesJson from '../../data/adequation/postes-agricoles.json';
 import analyseAnnonceJson from '../../data/adequation/analyse-annonce.json';
 import normesJson from '../../data/normes.json';
 import feminisationJson from '../../data/feminisation.json';
@@ -136,7 +137,11 @@ export interface Poste {
 }
 /** [question, signes rassurants, signes d'alerte]. */
 export type QuestionEntretien = [string, string[], string[]];
-export const POSTES_TYPES = postesTypesJson.postes as unknown as Poste[];
+/** Postes types : 5 du prototype puis 3 du monde agricole. */
+export const POSTES_TYPES = [
+  ...(postesTypesJson.postes as unknown as Poste[]),
+  ...(postesAgricolesJson.postes as unknown as Poste[]),
+];
 export const QUESTIONS_PAR_COMPORTEMENT =
   postesTypesJson.questions_par_comportement as unknown as Record<string, QuestionEntretien>;
 /** [expression régulière, drapeaux, traits attendus hauts, leviers offerts]. */

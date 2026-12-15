@@ -209,3 +209,70 @@
   flex-direction: column;
   gap: var(--mv-esp-2);
 }
+
+/* ---------- Espace recruteur (tableau de bord) ---------- */
+.recruteur {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: var(--mv-esp-6) clamp(var(--mv-esp-2), 5vw, var(--mv-esp-9));
+}
+.recruteur h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  color: var(--mv-bleu);
+}
+.recruteur h2 {
+  margin-top: var(--mv-esp-6);
+  font-size: var(--mv-taille-titre-carte);
+}
+.recruteur__intro {
+  max-width: 44rem;
+  font-size: var(--mv-taille-l);
+}
+.recruteur__campagnes {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--mv-esp-2);
+}
+.carte-campagne {
+  background: var(--mv-bleu-clair);
+  border-left: 6px solid var(--mv-vert);
+  padding: var(--mv-esp-3);
+}
+.carte-campagne h3 {
+  margin: 0.25rem 0;
+  font-size: var(--mv-taille-xl);
+  color: var(--mv-bleu);
+}
+.carte-campagne__client {
+  margin: 0;
+  font-size: var(--mv-taille-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.carte-campagne__poste,
+.carte-campagne__compte {
+  margin: 0;
+}
+.carte-campagne__compte {
+  font-weight: 700;
+  margin-top: var(--mv-esp-1);
+}
+.tableau-defilant {
+  overflow-x: auto;
+}
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+}
+.tableau th,
+.tableau td {
+  text-align: left;
+  padding: 0.625rem 0.75rem;
+  border-bottom: 1px solid var(--mv-gris-200);
+}
+.tableau thead th {
+  font-size: var(--mv-taille-s);
+  color: var(--mv-gris);
+}

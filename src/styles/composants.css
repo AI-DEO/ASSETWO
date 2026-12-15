@@ -5,10 +5,59 @@
   background: var(--mv-bleu-fonce);
   color: var(--mv-blanc);
   font-size: var(--mv-taille-xs);
+  padding: 0.375rem var(--mv-esp-2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem var(--mv-esp-2);
+}
+.bandeau-demo__mentions {
+  margin: 0;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  text-align: center;
-  padding: 0.5rem var(--mv-esp-2);
+}
+.bandeau-demo__outils {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--mv-esp-1) var(--mv-esp-2);
+}
+.bandeau-demo__role {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.bandeau-demo select,
+.bandeau-demo__reinit {
+  font: inherit;
+  font-size: var(--mv-taille-s);
+  min-height: 36px;
+  color: var(--mv-blanc);
+  background: transparent;
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: var(--mv-rayon-bouton);
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+}
+.bandeau-demo select option {
+  color: var(--mv-texte);
+}
+.bandeau-demo__reinit:hover,
+.bandeau-demo select:hover {
+  border-color: var(--mv-vert);
+}
+@media (max-width: 599px) {
+  .bandeau-demo {
+    justify-content: center;
+    text-align: center;
+  }
+  .bandeau-demo__outils {
+    flex-wrap: nowrap;
+  }
+  .masque-mobile {
+    display: none;
+  }
 }
 
 /* ---------- Boutons ---------- */
