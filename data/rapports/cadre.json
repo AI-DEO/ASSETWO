@@ -1,5 +1,5 @@
 {
-  "_note": "Textes de cadrage des rapports 1 à 4 (introductions, titres de pages, notes, méthode). Rédigés par nous à partir des prototypes, à valider par Motival. {P} = prénom, {nom} = prénom et nom, accords {il} {lui} {le} + dictionnaire de féminisation. Version « candidat » : textes adressés à la personne.",
+  "_note": "Textes de cadrage des rapports 1 à 5 et du guide d'entretien (introductions, titres de pages, notes, méthode). Rédigés par nous à partir des prototypes, à valider par Motival. {P} = prénom, {nom} = prénom et nom, accords {il} {lui} {le} + dictionnaire de féminisation. Version « candidat » : textes adressés à la personne.",
   "commun": {
     "prototype": "Prototype — scores non étalonnés",
     "demo": "Démonstration — profil fictif",
@@ -212,5 +212,116 @@
       "La note est estimée avec un modèle de réponse à l'item (modèle de Rasch) : après chaque réponse, le niveau de la personne est réévalué et la question suivante est choisie au plus près de ce niveau. La note de 1 à 10 suit une répartition de référence (2, 4, 9, 15, 20, 20, 15, 9, 4 et 2 %).",
       "Limites du prototype. Les difficultés des questions sont fixées a priori. Il faut les calibrer sur 300 à 500 personnes, puis faire valider le test par un psychométricien, avant tout usage en recrutement."
     ]
+  },
+  "adequation": {
+    "titre": "Adéquation à un poste",
+    "sousTitre": "Rapport d'adéquation",
+    "etabliLe": "Rapport établi le",
+    "intro": [
+      "Ce rapport rapproche le profil de {nom} des attentes définies pour le poste : les traits de personnalité utiles, les leviers de motivation que le poste peut offrir et le niveau de raisonnement nécessaire.",
+      "Il sert à préparer un entretien structuré. Il ne dit pas si la personne « convient » : il montre où son profil rejoint naturellement le poste et ce qu'il faut vérifier avec elle, à partir de faits concrets. Ce prototype n'est pas encore étalonné : les pourcentages sont indicatifs."
+    ],
+    "sommaire": [
+      "Synthèse",
+      "Personnalité au regard du poste",
+      "Traits clés par thème",
+      "Points forts et points à développer",
+      "Motivations",
+      "Raisonnement",
+      "Guide d'entretien",
+      "Questions sur les motivations"
+    ],
+    "pages": {
+      "synthese": ["Synthèse", "Potentiel d'adéquation au poste"],
+      "radar": ["Personnalité au regard du poste", "Les 20 traits, avec le niveau attendu pour les traits clés"],
+      "themes": ["Traits clés par thème", "Ce que le profil apporte sur chaque trait attendu"],
+      "forces": ["Points forts et points à développer", "Au regard des exigences du poste"],
+      "motivations": ["Motivations", "Ce que le poste offre, face à ce qui motive {P}"],
+      "raisonnement": ["Raisonnement", "Aisance face aux problèmes nouveaux"]
+    },
+    "lead": {
+      "bande": "Le profil de {P} présente une {bande} avec le poste de {poste}.",
+      "atouts": "Principaux appuis : {liste}.",
+      "explorer": "Points à explorer en entretien : {liste}.",
+      "aucunEcart": "Aucun écart marqué sur les traits clés du poste."
+    },
+    "commentLire": [
+      "Comment lire ce rapport",
+      "Le potentiel global combine la personnalité (40 %), les motivations (35 %) et le raisonnement (25 %), au regard des attentes définies pour le poste. C'est un point de départ pour l'entretien, pas une note de sélection : un écart signale un sujet à aborder, jamais un motif d'écarter quelqu'un."
+    ],
+    "incomplet": "Un des tests n'est pas terminé : le potentiel global est calculé sur les parties disponibles.",
+    "testManquant": "Ce test n'est pas encore terminé : cette partie sera complétée ensuite.",
+    "legende": [
+      "Trait clé en adéquation",
+      "Trait clé à explorer",
+      "Trait non attendu pour ce poste",
+      "Niveau attendu par le poste"
+    ],
+    "attenduHaut": "Attendu : élevé",
+    "attenduBas": "Attendu : mesuré",
+    "enAdequation": "En adéquation",
+    "aExplorer": "À explorer",
+    "pointsForts": "Points forts pour ce poste",
+    "pointsDevelopper": "Points à développer",
+    "aucunAtout": "Aucun trait clé ne ressort nettement : à explorer en entretien.",
+    "aucunDevelopper": "Aucun écart marqué sur les traits clés.",
+    "noteDevelopper": "Un point à développer n'est pas éliminatoire : il désigne un comportement qui demandera plus d'énergie à la personne dans ce poste, à vérifier avec elle en entretien.",
+    "adequationMotivations": "Adéquation des motivations",
+    "motivationsLecture": [
+      "Le poste répond bien aux principaux moteurs de {P}.",
+      "Le poste répond en partie aux moteurs de {P} : à préciser en entretien.",
+      "Le poste répond peu aux moteurs principaux de {P} : à explorer pour vérifier l'engagement dans la durée."
+    ],
+    "leviersOfferts": "Les leviers que le poste offre",
+    "moteursSatisfaits": "Moteurs que le poste nourrit",
+    "moteursPeuPresents": "Moteurs peu présents dans le poste",
+    "aucunSatisfait": "Aucun des 5 moteurs principaux n'est offert par le poste.",
+    "tousPresents": "Tous ses moteurs principaux sont présents dans le poste.",
+    "adequationRaisonnement": "Adéquation du raisonnement",
+    "raisonnementLecture": "{P} obtient {note}/10 pour un niveau attendu de {attendu}/10.",
+    "raisonnementAtteint": "Le niveau attendu est atteint.",
+    "raisonnementEcart": "L'écart est à mettre en regard de l'expérience et de l'accompagnement prévu à la prise de poste.",
+    "noteRaisonnement": "Le niveau attendu dépend de la complexité du poste. Le raisonnement ne mesure ni l'expérience, ni les connaissances du métier.",
+    "methode": [
+      "Le poste est décrit par ses traits de personnalité clés (avec le niveau attendu : élevé ou mesuré), les cinq leviers de motivation qu'il offre et le niveau de raisonnement nécessaire. Ces attentes sont définies par le consultant et le manager, et doivent rester liées au travail réel.",
+      "Chaque trait clé reçoit une adéquation de 0 à 100 % selon l'écart entre le score et le niveau attendu. Les motivations combinent le score des leviers offerts et la part des moteurs principaux de la personne que le poste nourrit. Le raisonnement est atteint dès que la note égale le niveau attendu.",
+      "Le potentiel global pondère ces trois parties : 40 % personnalité, 35 % motivations, 25 % raisonnement. Les questions d'entretien ciblent en priorité les comportements où l'écart est le plus grand.",
+      "Limites du prototype : les profils de poste sont des exemples à ajuster ; les tests ne sont pas encore étalonnés (300 à 500 personnes) ni validés par un psychométricien. Aucun candidat ne doit être écarté sur la base de ce rapport."
+    ]
+  },
+  "entretien": {
+    "titre": "Guide d'entretien",
+    "sousTitre": "Entretien structuré",
+    "pageIntro": ["Guide d'entretien", "{n} comportements clés à vérifier"],
+    "consigne": "Pour chaque comportement, posez la question, puis cochez ce que vous observez dans la réponse. Demandez des faits précis : quand, où, avec qui, ce que la personne a fait elle-même, et quel résultat.",
+    "conseilsTitre": "Bonnes pratiques",
+    "conseils": [
+      "Posez les mêmes questions à toutes les personnes rencontrées pour ce poste.",
+      "Notez des faits, pas des impressions.",
+      "Laissez le temps de répondre ; relancez par « Concrètement, qu'avez-vous fait ? ».",
+      "Ne posez aucune question sur l'âge, la santé, la famille, l'origine, les opinions ou la religion."
+    ],
+    "echelle": [
+      "Échelle de notation",
+      "1 : non démontré · 2 : en partie · 3 : démontré · 4 : point fort affirmé, avec plusieurs exemples."
+    ],
+    "prioritaire": "À explorer en priorité",
+    "aConfirmer": "À confirmer",
+    "suggestion": "Ce que suggère le profil",
+    "question": "Question",
+    "rassurants": "Indices rassurants",
+    "alertes": "Points de vigilance",
+    "note": "Note",
+    "notes": "Notes",
+    "pageMotivations": ["Questions sur les motivations", "Pour vérifier que le poste peut engager durablement"],
+    "relance": "Relance : « Pouvez-vous me donner un exemple récent ? »",
+    "synthese": ["Synthèse de l'entretien", "À compléter après l'échange"],
+    "syntheseRubriques": [
+      "Ce que l'entretien confirme",
+      "Ce qui reste à vérifier",
+      "Besoins d'accompagnement à la prise de poste",
+      "Avis de l'intervieweur"
+    ],
+    "aucun": "Le test de personnalité n'est pas terminé : les comportements clés seront proposés ensuite."
   }
 }

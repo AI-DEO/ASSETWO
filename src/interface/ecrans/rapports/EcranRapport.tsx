@@ -1,12 +1,14 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type ReactNode, type RefObject } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import cadre from '../../../../data/rapports/cadre.json';
 import { libelles } from '../../../config/libelles';
 import { nomFichierRapport } from '../../../domaine';
 import type { TestId } from '../../../donnees/modele';
 import { nomComplet, passationDe, resultatsDe } from '../../../donnees/profils';
+import { adequationPersonne } from '../../../donnees/recrutement';
 import { useDonnees } from '../../contexte/ContexteDonnees';
 import { DocumentRapport, type VersionRapport } from '../../rapports/Gabarit';
+import { GuideEntretien, RapportAdequation } from '../../rapports/RapportAdequation';
 import { RapportComportements } from '../../rapports/RapportComportements';
 import { RapportMotivations } from '../../rapports/RapportMotivations';
 import { RapportPersonnalite } from '../../rapports/RapportPersonnalite';
@@ -21,6 +23,12 @@ export const RAPPORTS = [
   { id: 'raisonnement', test: 'raisonnement', titre: cadre.raisonnement.titre },
 ] as const satisfies readonly { id: string; test: TestId; titre: string }[];
 export type RapportId = (typeof RAPPORTS)[number]['id'];
+
+/** Documents liés à un poste (?poste=ID), réservés au consultant / recruteur. */
+const DOCUMENTS_POSTE = {
+  adequation: cadre.adequation.titre,
+  entretien: cadre.entretien.titre,
+} as const;
 
 const LARGEUR_A4_PX = 794; // 210 mm à 96 ppp
 
@@ -58,8 +66,44 @@ export function EcranRapport() {
   const r = resultatsDe(donnees, id);
   const retour = estCandidat ? '/candidat/espace' : '/recruteur';
 
-  if (!def || !personne)
-    return <Introuvable retour={retour} message={libelles.rapports.introuvable} />;
+  if (!personne) return <Introuvable retour={retour} message={libelles.rapports.introuvable} />;
+
+  // Rapport 5 et guide d'entretien : liés à un poste, jamais visibles par le candidat.
+  if (rapport === 'adequation' || rapport === 'entretien') {
+    const poste = donnees.postes.find((x) => x.id === params.get('poste'));
+    if (estCandidat || !poste)
+      return <Introuvable retour="/recruteur" message={libelles.rapports.introuvable} />;
+    const a = adequationPersonne(donnees, poste, id);
+    const dates = (['personnalite', 'motivations', 'raisonnement'] as const)
+      .map((t) => passationDe(donnees, id, t)?.fin)
+      .filter((x): x is string => Boolean(x))
+      .sort();
+    const titre = DOCUMENTS_POSTE[rapport];
+    const props = { poste, a, scores: r.personnalite?.scores ?? null };
+    return (
+      <Apercu
+        retour="/recruteur"
+        titre={`${titre} · ${poste.n}`}
+        personne={nomComplet(personne)}
+        fichier={nomFichierRapport(`${titre} ${poste.n}`, nomComplet(personne))}
+        version="recruteur"
+        refDocument={document_}
+      >
+        <DocumentRapport
+          infos={{ personne, date: dates.at(-1), version: 'recruteur' }}
+          titre={`${titre} — ${poste.n} — ${nomComplet(personne)}`}
+        >
+          {rapport === 'adequation' ? (
+            <RapportAdequation {...props} />
+          ) : (
+            <GuideEntretien {...props} />
+          )}
+        </DocumentRapport>
+      </Apercu>
+    );
+  }
+
+  if (!def) return <Introuvable retour={retour} message={libelles.rapports.introuvable} />;
   const resultat = {
     personnalite: r.personnalite,
     motivations: r.motivations,
@@ -69,14 +113,55 @@ export function EcranRapport() {
   const date = passationDe(donnees, id, def.test)?.fin;
   const fichier = nomFichierRapport(def.titre, nomComplet(personne));
 
+  return (
+    <Apercu
+      retour={retour}
+      titre={def.titre}
+      personne={nomComplet(personne)}
+      fichier={fichier}
+      version={version}
+      refDocument={document_}
+    >
+      <DocumentRapport
+        infos={{ personne, date, version }}
+        titre={`${def.titre} — ${nomComplet(personne)}`}
+      >
+        {def.id === 'personnalite' && r.personnalite && <RapportPersonnalite p={r.personnalite} />}
+        {def.id === 'comportements' && r.personnalite && (
+          <RapportComportements p={r.personnalite} />
+        )}
+        {def.id === 'motivations' && r.motivations && <RapportMotivations m={r.motivations} />}
+        {def.id === 'raisonnement' && r.raisonnement && <RapportRaisonnement b={r.raisonnement} />}
+      </DocumentRapport>
+    </Apercu>
+  );
+}
+
+/** Barre d'outils (retour, titre, téléchargement) + aperçu A4 du document. */
+function Apercu({
+  retour,
+  titre,
+  personne,
+  fichier,
+  version,
+  refDocument,
+  children,
+}: {
+  retour: string;
+  titre: string;
+  personne: string;
+  fichier: string;
+  version: VersionRapport;
+  refDocument: RefObject<HTMLDivElement | null>;
+  children: ReactNode;
+}) {
   const telecharger = () => {
     // Le navigateur propose le titre du document comme nom du fichier PDF.
-    const titre = document.title;
+    const ancien = document.title;
     document.title = fichier;
     window.print();
-    document.title = titre;
+    document.title = ancien;
   };
-
   return (
     <div className="ecran-rapport">
       <div className="rapport-outils">
@@ -84,7 +169,7 @@ export function EcranRapport() {
           ← {libelles.rapports.retour}
         </Link>
         <p className="rapport-outils__titre">
-          {def.titre} · {nomComplet(personne)}
+          {titre} · {personne}
           {version === 'candidat' && <small> · {cadre.commun.versionCandidat}</small>}
         </p>
         <button type="button" className="bouton bouton--vert" onClick={telecharger}>
@@ -92,22 +177,8 @@ export function EcranRapport() {
         </button>
       </div>
       <p className="rapport-outils__aide">{libelles.rapports.aideImpression}</p>
-      <div className="apercu-a4" ref={document_}>
-        <DocumentRapport
-          infos={{ personne, date, version }}
-          titre={`${def.titre} — ${nomComplet(personne)}`}
-        >
-          {def.id === 'personnalite' && r.personnalite && (
-            <RapportPersonnalite p={r.personnalite} />
-          )}
-          {def.id === 'comportements' && r.personnalite && (
-            <RapportComportements p={r.personnalite} />
-          )}
-          {def.id === 'motivations' && r.motivations && <RapportMotivations m={r.motivations} />}
-          {def.id === 'raisonnement' && r.raisonnement && (
-            <RapportRaisonnement b={r.raisonnement} />
-          )}
-        </DocumentRapport>
+      <div className="apercu-a4" ref={refDocument}>
+        {children}
       </div>
     </div>
   );

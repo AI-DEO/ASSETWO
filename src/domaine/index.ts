@@ -10,3 +10,4 @@ export * from './adequation';
 export * from './accords';
 export * from './profil-croise';
 export * from './rapports';
+export * from './rapport-adequation';

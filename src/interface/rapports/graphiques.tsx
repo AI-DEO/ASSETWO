@@ -9,13 +9,17 @@ export function Radar({
   familles,
   titre,
   marques,
+  couleurs,
 }: {
   libelles: string[];
   valeurs: number[];
   familles: number[];
   titre: string;
-  /** Valeurs de référence optionnelles (ex. attendu du poste), dessinées en pointillés. */
+  /** Valeurs de référence optionnelles (ex. attendu du poste) : polygone en pointillés si toutes
+   * sont données, sinon un losange par branche renseignée. */
   marques?: (number | null)[];
+  /** Couleur de chaque point (remplace la couleur de famille), ex. selon le poste. */
+  couleurs?: string[];
 }) {
   const n = libelles.length;
   const c = 210;
@@ -44,7 +48,7 @@ export function Radar({
         const [x, y] = pt(i, 10);
         return <line key={i} x1={c} y1={c} x2={x} y2={y} stroke="#E3E6E8" />;
       })}
-      {marques && (
+      {marques && marques.every((v) => v !== null) && (
         <polygon
           points={marques.map((v, i) => pt(i, v ?? 0).join(',')).join(' ')}
           fill="none"
@@ -54,6 +58,25 @@ export function Radar({
         />
       )}
       <polygon points={poly} fill="rgba(0,92,162,.14)" stroke="#005CA2" strokeWidth="2.5" />
+      {marques &&
+        !marques.every((v) => v !== null) &&
+        marques.map((v, i) => {
+          if (v === null) return null;
+          const [x, y] = pt(i, v);
+          return (
+            <rect
+              key={`m${i}`}
+              x={x - 5}
+              y={y - 5}
+              width="10"
+              height="10"
+              transform={`rotate(45 ${x} ${y})`}
+              fill="#fff"
+              stroke="#B85400"
+              strokeWidth="2"
+            />
+          );
+        })}
       {valeurs.map((v, i) => {
         const [x, y] = pt(i, v);
         return (
@@ -62,7 +85,7 @@ export function Radar({
             cx={x}
             cy={y}
             r="5"
-            fill={COULEURS_FAMILLES[familles[i]!]}
+            fill={couleurs?.[i] ?? COULEURS_FAMILLES[familles[i]!]}
             stroke="#070707"
             strokeWidth="1"
           />

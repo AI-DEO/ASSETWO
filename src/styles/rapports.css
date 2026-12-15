@@ -748,6 +748,222 @@
   size: A4 portrait;
   margin: 0;
 }
+/* ---------- Rapport 5 : adéquation et guide d'entretien ---------- */
+.r-poste {
+  margin: 0;
+  color: var(--mv-gris);
+}
+.r-poste b {
+  color: var(--mv-bleu);
+}
+.r-synthese-adequation {
+  display: grid;
+  grid-template-columns: 62mm 1fr;
+  align-items: center;
+  gap: 6mm;
+  background: var(--mv-bleu-clair);
+  border-radius: 3mm;
+  padding: 5mm;
+}
+.r-anneaux {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+}
+.r-anneau {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1mm;
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: 9.5pt;
+  color: var(--mv-texte);
+}
+.r-anneau .anneau {
+  width: 32mm;
+  max-width: none;
+}
+.r-anneau--grand .anneau {
+  width: 52mm;
+}
+.r-anneau--grand {
+  font-size: 11pt;
+  color: var(--mv-bleu);
+}
+.r-legende {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2mm 6mm;
+  padding: 0;
+  margin: 0;
+  font-size: 9pt;
+}
+.r-legende li {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+}
+.r-legende i {
+  width: 3.5mm;
+  height: 3.5mm;
+  border-radius: 50%;
+  border: 1px solid #070707;
+}
+.r-legende i.r-legende__losange {
+  border-radius: 0;
+  border: 2px solid #b85400;
+  background: #fff;
+  transform: rotate(45deg) scale(0.8);
+}
+.r-trait-cle {
+  border-bottom: 1px solid var(--mv-gris-200);
+  padding: 1.5mm 0;
+}
+.r-trait-cle p {
+  margin: 0;
+}
+.r-trait-cle__tete {
+  display: flex;
+  align-items: baseline;
+  gap: 3mm;
+}
+.r-trait-cle__tete b {
+  color: var(--mv-texte);
+}
+.r-trait-cle__tete small {
+  color: var(--mv-gris);
+  margin-left: auto;
+}
+.r-trait-cle__tete strong {
+  font-family: var(--mv-police-titre);
+  color: var(--mv-bleu);
+}
+.r-etiquette {
+  font-size: 7.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 10mm;
+  padding: 0.4mm 2.5mm;
+}
+.r-etiquette--ok {
+  background: var(--mv-vert-clair);
+  color: var(--mv-vert-texte);
+}
+.r-etiquette--ko {
+  background: #fdeedf;
+  color: var(--mv-orange-texte);
+}
+.r-espace {
+  margin-top: 4mm;
+}
+.r-carte--douce {
+  background: var(--mv-gris-100);
+  border-color: transparent;
+}
+.r-sous-note {
+  font-size: 8.5pt;
+  color: var(--mv-gris);
+  margin: -2mm 0 0;
+  text-align: right;
+}
+.r-question-guide {
+  border-left: 5px solid var(--mv-vert);
+  background: var(--mv-vert-clair);
+  padding: 3mm 5mm;
+}
+.r-question-guide p {
+  margin: 0;
+}
+.r-question-guide p:nth-child(2) {
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: 12pt;
+  color: var(--mv-texte);
+}
+.r-cocher,
+.r-notation {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.r-cocher legend {
+  width: 100%;
+  margin-bottom: 2mm;
+}
+.r-cocher label {
+  display: flex;
+  gap: 2.5mm;
+  align-items: flex-start;
+  margin-bottom: 1.5mm;
+  font-size: 9.5pt;
+}
+.r-cocher input,
+.r-notation input {
+  width: 4mm;
+  height: 4mm;
+  margin: 0.4mm 0 0;
+  flex: none;
+  accent-color: var(--mv-bleu);
+}
+.r-notation {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+}
+.r-notation legend {
+  float: left;
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  color: var(--mv-bleu);
+  margin-right: 3mm;
+}
+.r-notation label {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  font-weight: 700;
+}
+.r-zone-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 1mm;
+  flex: 1;
+}
+.r-zone-notes textarea {
+  flex: 1;
+  min-height: 22mm;
+  resize: none;
+  font: inherit;
+  border: 1px solid var(--mv-gris-200);
+  border-radius: 1.5mm;
+  padding: 2mm;
+  background: repeating-linear-gradient(
+    #fff 0,
+    #fff 7.6mm,
+    var(--mv-gris-200) 7.6mm,
+    var(--mv-gris-200) calc(7.6mm + 1px)
+  );
+}
+.r-matrice-compacte .r-matrice__case {
+  min-height: 22mm;
+  padding: 2mm;
+}
+.r-matrice-compacte .r-matrice__case b {
+  font-size: 10pt;
+}
+.r-bloc-question {
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+  margin-bottom: 4mm;
+}
+
 @media print {
   html,
   body {
