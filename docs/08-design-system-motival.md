@@ -102,3 +102,19 @@ Héberger les polices localement (pas d'appel à Google Fonts en production, RGP
 ```
 
 Créer une page `/design` (non liée dans la navigation) qui montre tous les jetons et composants : elle sert de référence visuelle et de test de non-régression.
+
+## 7. Direction artistique retenue : « Plein champ » (15/12/2026)
+
+Choisie par Fred parmi trois pistes (maquettes : https://claude.ai/artifact/A5Sa8bESGC3b9Zau9pdwKV). Elle complète les sections précédentes ; en cas d'écart, cette section fait foi.
+
+- **Aplats francs** : grandes zones de bleu `#005CA2`, de vert `#96BF0D` et de bleu clair `#E6F0F8`, sans dégradé ni ombre.
+- **Typographie d'affiche** : Comfortaa 700 très grande pour les titres (46 → 80 px) et pour les phrases des tests (30 → 58 px) ; Nunito pour le texte courant. Polices hébergées avec l'application (`@fontsource`).
+- **Chiffres géants** 1, 2, 3 pour les étapes (88 → 150 px).
+- **Logo** toujours dans une pastille blanche sur fond bleu.
+- **Motif** : une grande feuille (inspirée de la feuille du logo) en bleu moyen `#0A68B2`, à moitié hors cadre, uniquement sur fond bleu.
+- **Bouton principal** vert à texte noir sur fond bleu ; bleu à texte blanc sur fond blanc. Majuscules, rayon 3 px.
+- **Question de test** : écran coupé en deux, A sur fond bleu, B sur fond blanc, pastille verte « ou » sur la couture. Côte à côte sur ordinateur, l'un sous l'autre sur téléphone. La réponse choisie s'entoure de vert.
+- **Progression** en 10 segments verts (plein / entamé / vide), sans compteur anxiogène.
+- **Bandeau démo** : bande bleu foncé en haut de chaque écran, en petites capitales.
+- Contrastes vérifiés automatiquement (`src/styles/contraste.ts` et ses tests) ; le vert sur bleu n'est permis que pour les très grands titres (3,2:1).
+- Référence vivante : la page `#/design` de l'application.

@@ -1,0 +1,353 @@
+/* Composants du design system « Plein champ ». Une classe = un composant (src/interface/composants). */
+
+/* ---------- Bandeau démo ---------- */
+.bandeau-demo {
+  background: var(--mv-bleu-fonce);
+  color: var(--mv-blanc);
+  font-size: var(--mv-taille-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.5rem var(--mv-esp-2);
+}
+
+/* ---------- Boutons ---------- */
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--mv-cible-min);
+  padding: 0.875rem 1.75rem;
+  border: 2px solid transparent;
+  border-radius: var(--mv-rayon-bouton);
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background var(--mv-transition),
+    color var(--mv-transition),
+    transform var(--mv-transition);
+}
+.bouton:active {
+  transform: translateY(1px);
+}
+.bouton--large {
+  padding: 1.25rem 2.75rem;
+  font-size: var(--mv-taille-m);
+}
+.bouton--vert {
+  background: var(--mv-vert);
+  color: var(--mv-texte);
+}
+.bouton--vert:hover {
+  background: var(--mv-vert-pale);
+}
+.bouton--bleu {
+  background: var(--mv-bleu);
+  color: var(--mv-blanc);
+}
+.bouton--bleu:hover {
+  background: var(--mv-bleu-fonce);
+}
+.bouton--contour {
+  background: var(--mv-blanc);
+  color: var(--mv-bleu);
+  border-color: var(--mv-bleu);
+}
+.bouton--contour:hover {
+  background: var(--mv-bleu-clair);
+}
+.bouton--contour-clair {
+  background: transparent;
+  color: var(--mv-blanc);
+  border-color: var(--mv-blanc);
+}
+.bouton--contour-clair:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.bouton--tertiaire {
+  background: transparent;
+  color: var(--mv-bleu);
+  padding-inline: 0.25rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--mv-police-texte);
+  font-size: var(--mv-taille-l);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bouton-a-plus {
+  min-width: var(--mv-cible-min);
+  min-height: 44px;
+  border: 2px solid var(--mv-bleu);
+  border-radius: var(--mv-rayon-bouton);
+  background: transparent;
+  color: var(--mv-bleu);
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  cursor: pointer;
+}
+.bouton-a-plus--clair {
+  border-color: var(--mv-blanc);
+  color: var(--mv-blanc);
+}
+.bouton-a-plus[aria-pressed='true'] {
+  background: var(--mv-vert);
+  border-color: var(--mv-vert);
+  color: var(--mv-texte);
+}
+
+/* ---------- Marque, pastille logo, en-tête ---------- */
+.pastille-logo {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--mv-rayon-pastille);
+  background: var(--mv-blanc);
+}
+.pastille-logo img {
+  object-fit: contain;
+}
+.marque {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--mv-esp-2);
+  color: var(--mv-blanc);
+  text-decoration: none;
+}
+.marque__nom {
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: var(--mv-taille-l);
+}
+.en-tete-bleu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--mv-esp-2);
+  background: var(--mv-bleu);
+  padding: var(--mv-esp-2) clamp(var(--mv-esp-2), 5vw, var(--mv-esp-9));
+}
+
+/* ---------- Progression en segments ---------- */
+.barre-segments {
+  display: grid;
+  gap: 4px;
+  height: 10px;
+}
+.barre-segments__seg--plein {
+  background: var(--mv-vert);
+}
+.barre-segments__seg--entame {
+  background: var(--mv-vert-pale);
+}
+.barre-segments__seg--vide {
+  background: var(--mv-gris-200);
+}
+
+/* ---------- Pastilles de niveau (palette séquentielle) ---------- */
+.pastille-niveau {
+  display: inline-block;
+  border-radius: var(--mv-rayon-pastille);
+  padding: 0.25rem 0.875rem;
+  font-weight: 700;
+  font-size: var(--mv-taille-s);
+}
+.pastille-niveau--1 {
+  background: var(--mv-bleu);
+  color: var(--mv-blanc);
+}
+.pastille-niveau--2 {
+  background: var(--mv-bleu-clair);
+  color: var(--mv-bleu-fonce);
+}
+.pastille-niveau--3 {
+  background: var(--mv-vert);
+  color: var(--mv-texte);
+}
+.pastille-niveau--4 {
+  background: var(--mv-vert-clair);
+  color: var(--mv-vert-texte);
+}
+.pastille-niveau--5 {
+  background: var(--mv-gris-100);
+  color: var(--mv-gris);
+}
+
+/* ---------- Champ ---------- */
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  max-width: 28rem;
+}
+.champ__libelle {
+  font-weight: 700;
+  color: var(--mv-texte);
+}
+.champ__saisie {
+  min-height: var(--mv-cible-min);
+  padding: 0 var(--mv-esp-2);
+  border: 2px solid var(--mv-gris-200);
+  border-radius: var(--mv-rayon-bouton);
+  font: inherit;
+  font-size: var(--mv-taille-l);
+  color: var(--mv-texte);
+}
+.champ__saisie:focus-visible {
+  border-color: var(--mv-bleu);
+}
+.champ__aide {
+  font-size: var(--mv-taille-s);
+  color: var(--mv-gris);
+}
+
+/* ---------- Bandes des tests ---------- */
+.bande-test {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--mv-esp-3);
+  padding: var(--mv-esp-4) clamp(var(--mv-esp-3), 4vw, 3.5rem);
+}
+/* largeur fixe : les titres restent alignés, quel que soit le chiffre */
+.bande-test__chiffre {
+  flex: none;
+  width: 0.7em;
+  text-align: center;
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: var(--mv-taille-chiffre);
+  line-height: 0.8;
+}
+.bande-test__titre {
+  font-size: clamp(1.375rem, 2.2vw, var(--mv-taille-titre-carte));
+}
+.bande-test__detail {
+  margin-top: 0.5rem;
+  font-size: var(--mv-taille-m);
+}
+.bande-test--vert {
+  background: var(--mv-vert);
+  color: var(--mv-texte);
+}
+.bande-test--bleu-clair {
+  background: var(--mv-bleu-clair);
+  color: var(--mv-bleu-fonce);
+}
+.bande-test--bleu-clair .bande-test__chiffre {
+  color: var(--mv-bleu);
+}
+.bande-test--blanc {
+  background: var(--mv-blanc);
+  color: var(--mv-gris);
+}
+.bande-test--blanc .bande-test__chiffre {
+  color: var(--mv-gris-200);
+}
+.bande-test--blanc .bande-test__titre {
+  color: var(--mv-bleu);
+}
+
+/* ---------- Choix en duel (écran coupé en deux) ---------- */
+.choix-duel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 34rem;
+}
+.choix-duel__moitie {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--mv-esp-2);
+  padding: var(--mv-esp-4) var(--mv-esp-3);
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  transition: filter var(--mv-transition);
+}
+.choix-duel__moitie:hover {
+  filter: brightness(1.06);
+}
+.choix-duel__moitie--a {
+  background: var(--mv-bleu);
+  color: var(--mv-blanc);
+  padding-bottom: var(--mv-esp-6);
+}
+.choix-duel__moitie--b {
+  background: var(--mv-blanc);
+  color: var(--mv-bleu);
+  padding-top: var(--mv-esp-6);
+}
+.choix-duel__moitie.est-choisi {
+  box-shadow: inset 0 0 0 6px var(--mv-vert);
+}
+.choix-duel__lettre {
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: var(--mv-taille-s);
+  letter-spacing: 0.1em;
+  opacity: 0.85;
+}
+.choix-duel__phrase {
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: var(--mv-taille-phrase);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+.choix-duel__touche {
+  display: none;
+  font-weight: 700;
+}
+.choix-duel__ou {
+  position: absolute;
+  right: var(--mv-esp-3);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--mv-rayon-pastille);
+  background: var(--mv-vert);
+  color: var(--mv-texte);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: var(--mv-taille-l);
+  pointer-events: none;
+}
+
+@media (min-width: 900px) {
+  .choix-duel {
+    grid-template-columns: 1fr 1fr;
+  }
+  .choix-duel__moitie {
+    justify-content: space-between;
+    padding: var(--mv-esp-8) var(--mv-esp-9);
+  }
+  .choix-duel__moitie--b {
+    padding-left: calc(var(--mv-esp-9) + 2rem);
+  }
+  .choix-duel__touche {
+    display: block;
+  }
+  .choix-duel__moitie--b .choix-duel__touche {
+    align-self: flex-end;
+  }
+  .choix-duel__ou {
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, -50%);
+    width: 6rem;
+    height: 6rem;
+    font-size: 1.5rem;
+  }
+}

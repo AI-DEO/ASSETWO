@@ -1,28 +1,61 @@
 /*
- * Jetons du design system Motival (docs/08-design-system-motival.md, § 6).
- * Les polices Comfortaa et Nunito seront hébergées localement à l'étape 1 ;
- * d'ici là, les polices système prennent le relais (aucun appel à Google Fonts).
+ * Jetons du design system Motival — direction « Plein champ » (docs/08-design-system-motival.md).
+ * Grands aplats bleu et vert, Comfortaa très grande pour les titres et les phrases, Nunito pour le texte.
+ * Tailles en rem : le mode « grand texte » agrandit tout d'un coup (classe .grand-texte sur <html>).
  */
 :root {
+  /* Couleurs de marque [Relevé] */
   --mv-bleu: #005ca2;
-  --mv-bleu-fonce: #003f70;
-  --mv-bleu-clair: #e6f0f8;
   --mv-vert: #96bf0d;
+  --mv-gris: #54595f;
+  --mv-texte: #070707;
+  --mv-corps: #333333;
+  --mv-blanc: #ffffff;
+
+  /* Déclinaisons [Dérivé] */
+  --mv-bleu-fonce: #003f70;
+  --mv-bleu-moyen: #0a68b2; /* motif décoratif sur fond bleu uniquement */
+  --mv-bleu-clair: #e6f0f8;
   --mv-vert-texte: #4f6b00;
+  --mv-vert-pale: #c5dc75;
   --mv-vert-clair: #f1f7dc;
   --mv-orange: #f16e00;
   --mv-orange-texte: #b85400;
   --mv-rouge: #a3271b;
-  --mv-texte: #070707;
-  --mv-corps: #333333;
-  --mv-gris: #54595f;
   --mv-gris-100: #f5f6f7;
   --mv-gris-200: #e3e6e8;
   --mv-gris-400: #9aa1a7;
-  --mv-blanc: #ffffff;
+
+  /* Typographie */
   --mv-police-titre: 'Comfortaa', system-ui, sans-serif;
-  --mv-police-texte: 'Nunito', 'Comfortaa', system-ui, sans-serif;
+  --mv-police-texte: 'Nunito', system-ui, sans-serif;
+  --mv-taille-xs: 0.75rem; /* 12 */
+  --mv-taille-s: 0.875rem; /* 14 */
+  --mv-taille-m: 1rem; /* 16 */
+  --mv-taille-l: 1.125rem; /* 18 */
+  --mv-taille-xl: 1.3125rem; /* 21 */
+  --mv-taille-titre-carte: 1.875rem; /* 30 */
+  --mv-taille-phrase: clamp(1.875rem, 4vw, 3.625rem); /* 30 → 58 : phrases des tests */
+  --mv-taille-affiche: clamp(2.875rem, 6.5vw, 5rem); /* 46 → 80 : grands titres */
+  --mv-taille-chiffre: clamp(5.5rem, 10vw, 9.375rem); /* 88 → 150 : chiffres 1-2-3 */
+
+  /* Espacements (base 8 px) */
+  --mv-esp-1: 0.5rem;
+  --mv-esp-2: 1rem;
+  --mv-esp-3: 1.5rem;
+  --mv-esp-4: 2rem;
+  --mv-esp-6: 3rem;
+  --mv-esp-8: 4rem;
+  --mv-esp-9: 4.5rem;
+
+  /* Formes */
   --mv-rayon-bouton: 3px;
-  --mv-rayon-carte: 8px;
-  --mv-ombre-carte: 0 0 20px -8px rgba(0, 0, 0, 0.2);
+  --mv-rayon-pastille: 999px;
+  --mv-cible-min: 48px; /* zone de tap minimale */
+  --mv-focus: 0 0 0 3px var(--mv-blanc), 0 0 0 6px var(--mv-texte);
+  --mv-transition: 200ms ease;
+}
+
+.grand-texte {
+  font-size: 112.5%;
 }

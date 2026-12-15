@@ -1,0 +1,211 @@
+/* Mise en page des écrans (les composants sont dans composants.css). */
+
+/* ---------- Accueil ---------- */
+.accueil {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.accueil__heros {
+  position: relative;
+  overflow: hidden;
+  background: var(--mv-bleu);
+  color: var(--mv-blanc);
+  padding: var(--mv-esp-3) var(--mv-esp-3) var(--mv-esp-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--mv-esp-4);
+}
+.accueil__feuille {
+  position: absolute;
+  right: -7rem;
+  bottom: -7rem;
+  width: 19rem;
+  color: var(--mv-bleu-moyen);
+  pointer-events: none;
+}
+.accueil__haut {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--mv-esp-2);
+}
+.accueil__bloc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--mv-esp-3);
+}
+.accueil__surtitre {
+  font-size: var(--mv-taille-s);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mv-bleu-clair);
+}
+.accueil__titre {
+  font-size: var(--mv-taille-affiche);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.accueil__mot-vert {
+  color: var(--mv-vert);
+}
+.accueil__intro {
+  font-size: var(--mv-taille-l);
+  max-width: 35rem;
+}
+.accueil__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--mv-esp-2) var(--mv-esp-4);
+}
+.accueil__actions .bouton {
+  flex: 1 1 100%;
+}
+.accueil__details summary {
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  min-height: var(--mv-cible-min);
+  display: flex;
+  align-items: center;
+}
+.accueil__details p {
+  max-width: 28rem;
+  color: var(--mv-bleu-clair);
+}
+.accueil__note {
+  font-size: var(--mv-taille-s);
+  color: var(--mv-bleu-clair);
+  max-width: 35rem;
+}
+.accueil__tests {
+  display: grid;
+  grid-auto-rows: minmax(0, 1fr);
+}
+.accueil__tests:focus {
+  outline: none;
+}
+
+@media (min-width: 900px) {
+  .accueil {
+    grid-template-columns: 7fr 5fr;
+    min-height: calc(100vh - 2rem);
+  }
+  .accueil__heros {
+    padding: var(--mv-esp-4) var(--mv-esp-9) var(--mv-esp-6);
+  }
+  .accueil__bloc {
+    margin-top: auto;
+    gap: var(--mv-esp-4);
+  }
+  .accueil__actions .bouton {
+    flex: none;
+  }
+  .accueil__feuille {
+    width: 38rem;
+    right: -11rem;
+    bottom: -12rem;
+  }
+}
+
+/* ---------- Pages simples (404) ---------- */
+.page-simple {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: var(--mv-esp-8) var(--mv-esp-3);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--mv-esp-3);
+}
+.page-simple h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--mv-bleu);
+}
+.page-simple__chiffre {
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: var(--mv-taille-chiffre);
+  line-height: 0.8;
+  color: var(--mv-vert);
+}
+
+/* ---------- Page /design ---------- */
+.design {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: var(--mv-esp-6) clamp(var(--mv-esp-2), 5vw, var(--mv-esp-9));
+  display: flex;
+  flex-direction: column;
+  gap: var(--mv-esp-8);
+}
+.design h1 {
+  font-size: var(--mv-taille-affiche);
+  color: var(--mv-bleu);
+}
+.design h2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  color: var(--mv-bleu);
+  margin-bottom: var(--mv-esp-3);
+}
+.design__section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mv-esp-3);
+}
+.design__rangee {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--mv-esp-2);
+}
+.design__fond-bleu {
+  background: var(--mv-bleu);
+  padding: var(--mv-esp-3);
+}
+.nuancier {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: var(--mv-esp-2);
+}
+.nuancier__echantillon {
+  height: 6rem;
+  border: 1px solid var(--mv-gris-200);
+}
+.nuancier__nom {
+  font-weight: 700;
+  margin-top: 0.5rem;
+  color: var(--mv-texte);
+}
+.nuancier__valeur {
+  font-size: var(--mv-taille-s);
+  color: var(--mv-gris);
+}
+.contrastes {
+  width: 100%;
+  border-collapse: collapse;
+}
+.contrastes th,
+.contrastes td {
+  text-align: left;
+  padding: 0.625rem 0.5rem;
+  border-bottom: 1px solid var(--mv-gris-200);
+}
+.contrastes__exemple {
+  padding: 0.25rem 0.75rem;
+  font-weight: 700;
+}
+.design__cadre {
+  border: 1px solid var(--mv-gris-200);
+}
+.typo-echelle {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mv-esp-2);
+}
