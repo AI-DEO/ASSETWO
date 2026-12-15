@@ -8,6 +8,8 @@ import { EcranTest, EntreeCandidat } from './ecrans/candidat/EcranTest';
 import { EspaceCandidat } from './ecrans/candidat/EspaceCandidat';
 import { Identite } from './ecrans/candidat/Identite';
 import { TableauTests } from './ecrans/candidat/TableauTests';
+import { Campagne } from './ecrans/recruteur/Campagne';
+import { EditeurPoste } from './ecrans/recruteur/EditeurPoste';
 import { EspaceRecruteur } from './ecrans/recruteur/EspaceRecruteur';
 import { EcranRapport } from './ecrans/rapports/EcranRapport';
 import { PageDesign } from './ecrans/PageDesign';
@@ -30,6 +32,9 @@ export function Application({ store }: { store?: DataStore }) {
           <Route path="/candidat/espace" element={<EspaceCandidat />} />
           <Route path="/rapports/:rapport/:personneId?" element={<EcranRapport />} />
           <Route path="/recruteur" element={<EspaceRecruteur />} />
+          <Route path="/recruteur/postes/nouveau" element={<EditeurPoste />} />
+          <Route path="/recruteur/postes/:posteId" element={<EditeurPoste />} />
+          <Route path="/recruteur/campagnes/:campagneId" element={<Campagne />} />
           {/* Page de référence du design system : volontairement absente de la navigation. */}
           <Route path="/design" element={<PageDesign />} />
           <Route path="*" element={<PageIntrouvable />} />

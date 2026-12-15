@@ -8,6 +8,8 @@ test('le sélecteur de rôle mène à l’espace recruteur et la réinitialisati
   await expect(
     page.getByRole('heading', { level: 1, name: 'Espace membre Motival' }),
   ).toBeVisible();
+  await expect(page.locator('.carte-campagne')).toHaveCount(5);
+  await page.getByRole('tab', { name: 'Vivier' }).click();
   await expect(page.getByRole('row')).toHaveCount(21);
 
   // Le rôle est conservé au rechargement.

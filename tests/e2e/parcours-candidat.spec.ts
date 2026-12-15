@@ -163,6 +163,7 @@ test('un candidat passe les trois tests de bout en bout, avec pause et reprise',
 
   // Les résultats sont calculés et visibles côté membre Motival.
   await page.getByLabel('Voir en tant que').selectOption('membre');
+  await page.getByRole('tab', { name: 'Vivier' }).click();
   await expect(page.getByRole('row', { name: /Camille Exemple/ })).toContainText(
     'Personnalité · Motivations · Raisonnement',
   );
