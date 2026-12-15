@@ -589,11 +589,56 @@
   font-size: var(--mv-taille-s);
 }
 
+/* Mes rapports */
+.espace__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--mv-esp-1);
+}
+.liste-rapports {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--mv-esp-2);
+}
+.liste-rapports li {
+  display: flex;
+  align-items: center;
+  gap: var(--mv-esp-2);
+  padding: var(--mv-esp-2);
+  border: 1px solid var(--mv-gris-200);
+  border-radius: 6px;
+}
+.liste-rapports__icone {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 3.5rem;
+  background: var(--mv-bleu);
+  color: var(--mv-blanc);
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  border-radius: 3px;
+  flex: none;
+}
+.liste-rapports__titre {
+  flex: 1;
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+}
+.liste-rapports__attente {
+  font-size: var(--mv-taille-s);
+  color: var(--mv-gris);
+}
+
 /* Mobile */
 @media (max-width: 760px) {
   .colonnes-2,
   .colonnes-3,
-  .zones {
+  .zones,
+  .liste-rapports {
     grid-template-columns: 1fr;
   }
   .carte-espace--style {

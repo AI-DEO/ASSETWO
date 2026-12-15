@@ -44,6 +44,7 @@ import {
 } from '../../composants/graphiques/palette';
 import { RoueStyles } from '../../composants/graphiques/RoueStyles';
 import { useDonnees } from '../../contexte/ContexteDonnees';
+import { RAPPORTS } from '../rapports/EcranRapport';
 import { ID_CANDIDAT } from './etat';
 
 const E = lc.espace;
@@ -126,9 +127,21 @@ export function ProfilCroise({
               {E.titre} · {E.evaluations(nb)}
             </p>
           </div>
-          <LienBouton vers="/candidat/tests" variante="contour-clair">
-            {lc.retourTableau}
-          </LienBouton>
+          <div className="espace__actions">
+            <a
+              href="#mes-rapports"
+              className="bouton bouton--vert"
+              onClick={(e) => {
+                e.preventDefault();
+                allerA('mes-rapports');
+              }}
+            >
+              {libelles.rapports.mesRapports}
+            </a>
+            <LienBouton vers="/candidat/tests" variante="contour-clair">
+              {lc.retourTableau}
+            </LienBouton>
+          </div>
         </header>
 
         {!p ? (
@@ -136,6 +149,7 @@ export function ProfilCroise({
         ) : (
           <Contenu p={p} m={m} b={b} acc={acc} />
         )}
+        <MesRapports faits={{ personnalite: !!p, motivations: !!m, raisonnement: !!b }} />
         <p className="espace__usage">{TEXTES.usage}</p>
       </div>
     </>
@@ -618,5 +632,42 @@ function Logique({ b }: { b: ResultatRaisonnement }) {
         </div>
       </section>
     </>
+  );
+}
+
+/** Onglet « Mes rapports » : les 4 rapports individuels, en version candidat. */
+function MesRapports({
+  faits,
+}: {
+  faits: Record<'personnalite' | 'motivations' | 'raisonnement', boolean>;
+}) {
+  return (
+    <section className="carte-espace" aria-labelledby="mes-rapports">
+      <h2 id="mes-rapports" tabIndex={-1} className="carte-espace__titre">
+        {libelles.rapports.mesRapports}
+      </h2>
+      <p className="carte-espace__aide">{libelles.rapports.mesRapportsAide}</p>
+      <ul className="liste-rapports">
+        {RAPPORTS.map((r) => (
+          <li key={r.id}>
+            <span className="liste-rapports__icone" aria-hidden="true">
+              A4
+            </span>
+            <span className="liste-rapports__titre">{r.titre}</span>
+            {faits[r.test] ? (
+              <LienBouton
+                vers={`/rapports/${r.id}/${ID_CANDIDAT}?version=candidat`}
+                variante="bleu"
+              >
+                {libelles.rapports.ouvrir}
+                <span className="visuellement-cache"> : {r.titre}</span>
+              </LienBouton>
+            ) : (
+              <span className="liste-rapports__attente">{libelles.rapports.nonDisponible}</span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
