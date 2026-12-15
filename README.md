@@ -2,7 +2,16 @@
 
 Application d'évaluation (personnalité, motivations, raisonnement) et d'aide au recrutement pour le **Réseau Motival**, ses membres et leurs clients.
 
-> **Statut : kit de démarrage.** Ce dépôt contient le cahier des charges, les spécifications, les données validées et les prototypes de référence. Le développement de l'application se fait avec Claude Code en suivant `docs/09-feuille-de-route.md`.
+> **Statut : étape 0 (squelette).** Le projet est en place (Vite + React + TypeScript, tests, publication GitHub Pages). Architecture : [`docs/architecture.md`](docs/architecture.md). Le développement avance étape par étape en suivant `docs/09-feuille-de-route.md`.
+
+## Lancer le projet en local
+
+```
+npm install
+npm run dev          # http://localhost:5173
+npm run verifier     # formatage, lint, types, tests unitaires
+npm run test:e2e     # tests Playwright (téléphone et bureau)
+```
 
 ## Pour démarrer
 
@@ -18,6 +27,8 @@ Application d'évaluation (personnalité, motivations, raisonnement) et d'aide a
 | [`docs/`](docs/) | cahier des charges, specs des tests, rapports, espace recruteur, design system Motival, feuille de route, prompts |
 | [`data/`](data/) | banques d’items, textes de rapports, postes types, profils fictifs (JSON) |
 | [`reference/prototypes/`](reference/prototypes/) | sources des prototypes validés (logique de calcul de référence) |
+| [`src/`](src/) | code de l'application (domaine pur, données, interface, rapports, styles) |
+| [`tests/`](tests/) | tests unitaires (Vitest) et de bout en bout (Playwright) |
 
 ## Phases
 

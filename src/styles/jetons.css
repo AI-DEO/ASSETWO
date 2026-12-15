@@ -1,0 +1,28 @@
+/*
+ * Jetons du design system Motival (docs/08-design-system-motival.md, § 6).
+ * Les polices Comfortaa et Nunito seront hébergées localement à l'étape 1 ;
+ * d'ici là, les polices système prennent le relais (aucun appel à Google Fonts).
+ */
+:root {
+  --mv-bleu: #005ca2;
+  --mv-bleu-fonce: #003f70;
+  --mv-bleu-clair: #e6f0f8;
+  --mv-vert: #96bf0d;
+  --mv-vert-texte: #4f6b00;
+  --mv-vert-clair: #f1f7dc;
+  --mv-orange: #f16e00;
+  --mv-orange-texte: #b85400;
+  --mv-rouge: #a3271b;
+  --mv-texte: #070707;
+  --mv-corps: #333333;
+  --mv-gris: #54595f;
+  --mv-gris-100: #f5f6f7;
+  --mv-gris-200: #e3e6e8;
+  --mv-gris-400: #9aa1a7;
+  --mv-blanc: #ffffff;
+  --mv-police-titre: 'Comfortaa', system-ui, sans-serif;
+  --mv-police-texte: 'Nunito', 'Comfortaa', system-ui, sans-serif;
+  --mv-rayon-bouton: 3px;
+  --mv-rayon-carte: 8px;
+  --mv-ombre-carte: 0 0 20px -8px rgba(0, 0, 0, 0.2);
+}

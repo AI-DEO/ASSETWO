@@ -1,0 +1,174 @@
+/* Styles de base minimaux : ils seront remplacés par les composants de l'étape 1. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--mv-police-texte);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--mv-corps);
+  background: var(--mv-gris-100);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--mv-police-titre);
+  color: var(--mv-bleu);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 30px;
+  color: var(--mv-texte);
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 0 0 4px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--mv-vert);
+  outline-offset: 2px;
+}
+
+.conteneur {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.bandeau-demo {
+  background: var(--mv-bleu-clair);
+  color: var(--mv-bleu-fonce);
+  text-align: center;
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.en-tete {
+  background: var(--mv-blanc);
+  border-bottom: 1px solid var(--mv-gris-200);
+}
+
+.en-tete__ligne {
+  display: flex;
+  align-items: center;
+  min-height: 72px;
+}
+
+.en-tete__marque {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--mv-bleu);
+}
+
+.en-tete__nom {
+  font-family: var(--mv-police-titre);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+main {
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+.chapo {
+  font-size: 18px;
+  max-width: 720px;
+}
+
+.grille-cartes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+
+.carte {
+  background: var(--mv-blanc);
+  border-radius: var(--mv-rayon-carte);
+  box-shadow: var(--mv-ombre-carte);
+  padding: 24px;
+}
+
+.carte p {
+  margin: 0 0 12px;
+}
+
+.carte__duree {
+  color: var(--mv-vert-texte);
+  font-weight: 700;
+}
+
+.pastille {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 14px;
+  background: var(--mv-bleu-clair);
+  color: var(--mv-bleu-fonce);
+}
+
+.encadre {
+  margin-top: 32px;
+  padding: 16px 24px;
+  background: var(--mv-blanc);
+  border-left: 4px solid var(--mv-vert);
+  border-radius: var(--mv-rayon-carte);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--mv-bleu);
+  color: var(--mv-blanc);
+  font-family: var(--mv-police-titre);
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: var(--mv-rayon-bouton);
+}
+
+.bouton:hover {
+  background: var(--mv-bleu-fonce);
+}
+
+@media (min-width: 768px) {
+  .conteneur {
+    padding: 0 32px;
+  }
+
+  .grille-cartes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .bouton {
+    padding: 15px 45px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
