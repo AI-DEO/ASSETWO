@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router';
 import { NOM_APPLICATION } from '../../config/application';
 import { libelles } from '../../config/libelles';
 import { BandeTest } from '../composants/BandeTest';
@@ -11,11 +12,8 @@ const TONS = ['vert', 'bleu-clair', 'blanc'] as const;
 export function Accueil() {
   const [ligne1, debut2, motVert, fin2] = libelles.accrocheAccueil;
 
-  function allerAuxTests() {
-    const tests = document.getElementById('tests');
-    tests?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    tests?.focus({ preventScroll: true });
-  }
+  const naviguer = useNavigate();
+  const allerAuxTests = () => naviguer('/candidat');
 
   return (
     <div className="accueil">

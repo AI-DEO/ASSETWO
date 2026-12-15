@@ -1,7 +1,8 @@
 import { defineConfig, devices } from '@playwright/test';
 
 // Tests de bout en bout sur le site construit (npm run build puis vite preview).
-// Deux formats imposés par CLAUDE.md : téléphone (390 px) et bureau (1280 px).
+// Formats imposés par CLAUDE.md : téléphone (390 px) et bureau (1280 px), plus l'iPhone SE (375 × 667)
+// pour le parcours candidat complet.
 export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
@@ -14,7 +15,19 @@ export default defineConfig({
   },
   projects: [
     {
+      // Critère d'acceptation docs/02 : les 3 tests passés sur un iPhone SE (375 × 667).
+      name: 'iphone-se',
+      testMatch: /parcours-.*\.spec\.ts/,
+      use: {
+        ...devices['Desktop Chrome'],
+        viewport: { width: 375, height: 667 },
+        isMobile: true,
+        hasTouch: true,
+      },
+    },
+    {
       name: 'mobile',
+      testIgnore: /parcours-.*\.spec\.ts/,
       use: {
         ...devices['Desktop Chrome'],
         viewport: { width: 390, height: 844 },

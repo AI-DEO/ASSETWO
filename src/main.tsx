@@ -7,6 +7,7 @@ import './styles/jetons.css';
 import './styles/base.css';
 import './styles/composants.css';
 import './styles/ecrans.css';
+import './styles/candidat.css';
 
 const racine = document.getElementById('racine');
 if (!racine) throw new Error('Élément #racine introuvable dans index.html');

@@ -4,6 +4,9 @@ import type { DataStore } from '../donnees/DataStore';
 import { BandeauDemo } from './composants/BandeauDemo';
 import { FournisseurDonnees } from './contexte/ContexteDonnees';
 import { Accueil } from './ecrans/Accueil';
+import { EcranTest, EntreeCandidat } from './ecrans/candidat/EcranTest';
+import { Identite } from './ecrans/candidat/Identite';
+import { TableauTests } from './ecrans/candidat/TableauTests';
 import { EspaceRecruteur } from './ecrans/recruteur/EspaceRecruteur';
 import { PageDesign } from './ecrans/PageDesign';
 import { PageIntrouvable } from './ecrans/PageIntrouvable';
@@ -18,6 +21,10 @@ export function Application({ store }: { store?: DataStore }) {
       <main id="contenu">
         <Routes>
           <Route path="/" element={<Accueil />} />
+          <Route path="/candidat" element={<EntreeCandidat />} />
+          <Route path="/candidat/identite" element={<Identite />} />
+          <Route path="/candidat/tests" element={<TableauTests />} />
+          <Route path="/candidat/test/:test" element={<EcranTest />} />
           <Route path="/recruteur" element={<EspaceRecruteur />} />
           {/* Page de référence du design system : volontairement absente de la navigation. */}
           <Route path="/design" element={<PageDesign />} />

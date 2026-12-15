@@ -42,6 +42,8 @@ export interface PassationRaisonnement extends PassationBase {
   graine: number;
   tutorielVu: boolean;
   journal: EntreeJournal[];
+  /** Problème affiché et pas encore répondu (s'il est interrompu, il compte comme passé). */
+  questionOuverte?: { index: number; debut: string };
 }
 export type Passation = PassationPersonnalite | PassationMotivations | PassationRaisonnement;
 
