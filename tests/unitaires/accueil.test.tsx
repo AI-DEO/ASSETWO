@@ -80,7 +80,7 @@ describe('Sélecteur de rôle', () => {
     expect(
       await findByRole('heading', { level: 1, name: 'Espace membre Motival' }),
     ).toBeInTheDocument();
-    expect(await findByRole('heading', { name: 'Vivier de candidats' })).toBeInTheDocument();
+    expect(await findByRole('tab', { name: 'Vivier' })).toBeInTheDocument();
   });
 
   it('demande une confirmation avant de réinitialiser la démonstration', () => {
