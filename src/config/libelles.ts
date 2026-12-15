@@ -13,6 +13,12 @@ export const libelles = {
   allerAuContenu: 'Aller au contenu',
   choisir: 'Choisir',
   ou: 'ou',
+  voirEnTantQue: 'Voir en tant que',
+  roles: { candidat: 'Candidat', membre: 'Membre Motival', client: 'Client' },
+  reinitialiserCourt: 'Réinitialiser',
+  reinitialiserSuite: 'la démonstration',
+  reinitialiserConfirmer: 'Tout effacer ? Cliquez pour confirmer',
+  chargement: 'Chargement…',
 
   // Accueil
   titreAccueil: `${NOM_APPLICATION} — démonstration`,
@@ -31,6 +37,20 @@ export const libelles = {
   ],
   aideDecision:
     "Une aide à la réflexion et à l'entretien, jamais une décision automatique. Aucune donnée réelle : les réponses restent dans votre navigateur.",
+
+  // Espace recruteur (tableau de bord provisoire, complété à l'étape 7)
+  recruteurTitre: { membre: 'Espace membre Motival', client: 'Espace client' },
+  recruteurIntro:
+    "Postes, campagnes et candidats de démonstration. Les résultats sont une aide à la réflexion et à l'entretien : aucune décision automatique.",
+  campagnesEnCours: 'Campagnes en cours',
+  vivier: 'Vivier de candidats',
+  colonnesVivier: ['Nom', 'Poste actuel', 'Tests terminés'] as const,
+  testsCourts: {
+    personnalite: 'Personnalité',
+    motivations: 'Motivations',
+    raisonnement: 'Raisonnement',
+  },
+  candidatsCompte: (n: number) => `${n} candidat${n > 1 ? 's' : ''}`,
 
   // Page design
   titreDesign: 'Design system « Plein champ »',

@@ -1,0 +1,68 @@
+{
+  "_note": "Postes types du monde agricole ajoutés à l'étape 3 (agrodistribution et conseil). Même format que postes-types.json : p = traits clés (h = élevé attendu), m = 5 leviers offerts, r = niveau de raisonnement attendu. Contenu rédigé pour la démonstration, à valider par Motival.",
+  "postes": [
+    {
+      "n": "Technico-commercial en agrofourniture",
+      "d": "Conseille les agriculteurs de son secteur sur les semences, la nutrition et la protection des cultures, et développe son portefeuille.",
+      "p": {
+        "soc": "h",
+        "aff": "h",
+        "amb": "h",
+        "ass": "h",
+        "res": "h",
+        "cur": "h",
+        "fia": "h"
+      },
+      "m": [
+        "rel",
+        "rei",
+        "aut",
+        "gai",
+        "res"
+      ],
+      "r": 6
+    },
+    {
+      "n": "Conseiller en productions végétales",
+      "d": "Accompagne les exploitations dans leurs choix techniques, réalise des diagnostics et anime des tours de plaine.",
+      "p": {
+        "cur": "h",
+        "soc": "h",
+        "fia": "h",
+        "org": "h",
+        "per": "h",
+        "bie": "h",
+        "pru": "h"
+      },
+      "m": [
+        "uti",
+        "apr",
+        "ana",
+        "rel",
+        "aut"
+      ],
+      "r": 7
+    },
+    {
+      "n": "Responsable de silo",
+      "d": "Organise la collecte, le stockage et les expéditions de céréales, encadre une petite équipe saisonnière et garantit la sécurité du site.",
+      "p": {
+        "org": "h",
+        "fia": "h",
+        "pru": "h",
+        "aff": "h",
+        "res": "h",
+        "mai": "h",
+        "coo": "h"
+      },
+      "m": [
+        "res",
+        "str",
+        "col",
+        "act",
+        "sec"
+      ],
+      "r": 5
+    }
+  ]
+}

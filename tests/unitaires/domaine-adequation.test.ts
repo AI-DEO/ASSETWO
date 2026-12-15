@@ -29,14 +29,14 @@ function profil(graine: number) {
 
 describe('adéquation : identique au prototype', () => {
   it('les postes types du prototype et de data/ sont les mêmes', () => {
-    expect(POSTES_TYPES.map((p) => [p.n, p.p, p.m, p.r])).toEqual(
+    expect(POSTES_TYPES.slice(0, 5).map((p) => [p.n, p.p, p.m, p.r])).toEqual(
       JSON.parse(JSON.stringify(proto.JOBS.map((p) => [p.n, p.p, p.m, p.r]))),
     );
   });
 
   it.each([1, 42, 2026, 777, 31415])('5 postes, profil de graine %i', (graine) => {
     const pr = profil(graine);
-    POSTES_TYPES.forEach((poste, j) => {
+    POSTES_TYPES.slice(0, 5).forEach((poste, j) => {
       const a = proto.compute(j, pr.personnalite, pr.motivations, pr.raisonnement) as Record<
         string,
         number

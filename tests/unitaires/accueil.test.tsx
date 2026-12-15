@@ -72,3 +72,21 @@ describe('Page introuvable', () => {
     expect(screen.getByRole('link', { name: "Revenir à l'accueil" })).toBeInTheDocument();
   });
 });
+
+describe('Sélecteur de rôle', () => {
+  it('ouvre l’espace recruteur quand on choisit « Membre Motival »', async () => {
+    const { findByRole, getByLabelText } = afficher();
+    fireEvent.change(getByLabelText('Voir en tant que'), { target: { value: 'membre' } });
+    expect(
+      await findByRole('heading', { level: 1, name: 'Espace membre Motival' }),
+    ).toBeInTheDocument();
+    expect(await findByRole('heading', { name: 'Vivier de candidats' })).toBeInTheDocument();
+  });
+
+  it('demande une confirmation avant de réinitialiser la démonstration', () => {
+    afficher();
+    const bouton = screen.getByRole('button', { name: 'Réinitialiser la démonstration' });
+    fireEvent.click(bouton);
+    expect(bouton).toHaveAccessibleName('Tout effacer ? Cliquez pour confirmer');
+  });
+});

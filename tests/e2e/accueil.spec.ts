@@ -23,7 +23,7 @@ test('la page d’accueil s’affiche avec le bandeau démo, le logo et les poli
 });
 
 test('aucun défilement horizontal', async ({ page }) => {
-  for (const chemin of ['./', './#/design']) {
+  for (const chemin of ['./', './#/design', './#/recruteur']) {
     await page.goto(chemin);
     const debordement = await page.evaluate(
       () => document.documentElement.scrollWidth - document.documentElement.clientWidth,

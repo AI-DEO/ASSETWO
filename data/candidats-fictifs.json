@@ -1,5 +1,5 @@
 {
-  "_note": "Prénoms, noms, genre grammatical et poste actuel des 12 candidats fictifs du prototype recruteur. Scores générés de façon déterministe (voir reference/prototypes/recruteur/app.js, genCands, graine 11). À enrichir avec des métiers du monde agricole.",
+  "_note": "Prénoms, noms, genre grammatical et poste actuel des candidats fictifs. Les 12 premiers viennent du prototype recruteur ; les 8 suivants (monde agricole) ont été ajoutés à l'étape 3. Les réponses aux tests sont simulées de façon déterministe par src/donnees/demo.ts.",
   "personnes": [
     {
       "prenom": "Camille",
@@ -72,6 +72,54 @@
       "nom": "Benali",
       "genre": "m",
       "poste": "Agent d'entretien, encadrant"
+    },
+    {
+      "prenom": "Antoine",
+      "nom": "Lefèvre",
+      "genre": "m",
+      "poste": "Technico-commercial en agrofourniture"
+    },
+    {
+      "prenom": "Pauline",
+      "nom": "Garnier",
+      "genre": "f",
+      "poste": "Conseillère en productions végétales"
+    },
+    {
+      "prenom": "Maxime",
+      "nom": "Chevalier",
+      "genre": "m",
+      "poste": "Chef de silo"
+    },
+    {
+      "prenom": "Émilie",
+      "nom": "Robin",
+      "genre": "f",
+      "poste": "Animatrice de groupes d'agriculteurs"
+    },
+    {
+      "prenom": "Romain",
+      "nom": "Faure",
+      "genre": "m",
+      "poste": "Vendeur conseil en libre-service agricole"
+    },
+    {
+      "prenom": "Justine",
+      "nom": "Perrin",
+      "genre": "f",
+      "poste": "Assistante commerciale en coopérative"
+    },
+    {
+      "prenom": "Bastien",
+      "nom": "Morel",
+      "genre": "m",
+      "poste": "Chauffeur et magasinier en dépôt agricole"
+    },
+    {
+      "prenom": "Aurélie",
+      "nom": "Gauthier",
+      "genre": "f",
+      "poste": "Responsable qualité en coopérative"
     }
   ]
 }
