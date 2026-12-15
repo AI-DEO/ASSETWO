@@ -1,0 +1,11 @@
+# Contenus validés : ne jamais reformater automatiquement
+data/
+docs/
+reference/
+public/
+*.md
+dist/
+coverage/
+test-results/
+playwright-report/
+package-lock.json
