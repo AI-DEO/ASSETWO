@@ -1,0 +1,67 @@
+{
+  "_note": "Règles de création d un poste depuis une annonce collée. mots_cles : [regex, flags, traits attendus hauts, leviers offerts]. criteres_discriminatoires : [regex, flags, critère] → afficher une alerte, ne jamais bloquer silencieusement.",
+  "mots_cles": [
+    [
+      "accueil|public|usager|guichet",
+      "i",
+      ["soc","bie","mai"],
+      ["rel","uti"]
+    ],
+    [
+      "commerc|vente|prospect|client",
+      "i",
+      ["aff","soc","amb","res"],
+      ["rei","gai","rel"]
+    ],
+    [
+      "rigueur|administratif|dossier|courrier|planning",
+      "i",
+      ["org","fia","pru"],
+      ["str","sec"]
+    ],
+    [
+      "équipe|encadr|manag|chef",
+      "i",
+      ["aff","org","coo"],
+      ["inf","col"]
+    ],
+    [
+      "form|anim|pédago|accompagn",
+      "i",
+      ["soc","cur","ima"],
+      ["apr","uti","rel"]
+    ],
+    [
+      "autonom|initiative",
+      "i",
+      ["con","ass"],
+      ["aut"]
+    ],
+    [
+      "pression|urgence|stress",
+      "i",
+      ["res","ser"],
+      ["act"]
+    ],
+    [
+      "créat|innov|projet",
+      "i",
+      ["ima","cha","cur"],
+      ["cre","var"]
+    ],
+    [
+      "sécurité|qualité|norme",
+      "i",
+      ["pru","fia"],
+      ["str"]
+    ]
+  ],
+  "criteres_discriminatoires": [
+    ["\\bjeune\\b|moins de \\d+ ans|\\d+\\s*[-à]\\s*\\d+\\s*ans","i","âge"],
+    ["\\bhomme\\b|\\bfemme\\b","i","sexe"],
+    ["nationalité|français d'origine|origine","i","origine"],
+    ["sans enfant|célibataire|situation familiale","i","situation de famille"],
+    ["bonne présentation|physique","i","apparence physique"],
+    ["religion|religieu","i","religion"]
+  ]
+}

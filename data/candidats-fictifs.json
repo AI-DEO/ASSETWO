@@ -1,0 +1,77 @@
+{
+  "_note": "Prénoms, noms, genre grammatical et poste actuel des 12 candidats fictifs du prototype recruteur. Scores générés de façon déterministe (voir reference/prototypes/recruteur/app.js, genCands, graine 11). À enrichir avec des métiers du monde agricole.",
+  "personnes": [
+    {
+      "prenom": "Camille",
+      "nom": "Martin",
+      "genre": "f",
+      "poste": "Chargée d'accueil, office de tourisme"
+    },
+    {
+      "prenom": "Julien",
+      "nom": "Bernard",
+      "genre": "m",
+      "poste": "Technico-commercial"
+    },
+    {
+      "prenom": "Sarah",
+      "nom": "Dubois",
+      "genre": "f",
+      "poste": "Assistante de gestion"
+    },
+    {
+      "prenom": "Thomas",
+      "nom": "Petit",
+      "genre": "m",
+      "poste": "Chef de chantier"
+    },
+    {
+      "prenom": "Inès",
+      "nom": "Moreau",
+      "genre": "f",
+      "poste": "Formatrice indépendante"
+    },
+    {
+      "prenom": "Lucas",
+      "nom": "Laurent",
+      "genre": "m",
+      "poste": "Agent administratif"
+    },
+    {
+      "prenom": "Manon",
+      "nom": "Girard",
+      "genre": "f",
+      "poste": "Conseillère clientèle"
+    },
+    {
+      "prenom": "Hugo",
+      "nom": "Roux",
+      "genre": "m",
+      "poste": "Responsable d'agence"
+    },
+    {
+      "prenom": "Léa",
+      "nom": "Fournier",
+      "genre": "f",
+      "poste": "Secrétaire médicale"
+    },
+    {
+      "prenom": "Nathan",
+      "nom": "Mercier",
+      "genre": "m",
+      "poste": "Animateur jeunesse"
+    },
+    {
+      "prenom": "Chloé",
+      "nom": "Blanc",
+      "genre": "f",
+      "poste": "Commerciale sédentaire"
+    },
+    {
+      "prenom": "Karim",
+      "nom": "Benali",
+      "genre": "m",
+      "poste": "Agent d'entretien, encadrant"
+    }
+  ]
+}

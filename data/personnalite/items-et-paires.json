@@ -1,0 +1,197 @@
+{
+  "_source": "IPIP-NEO-120 FR, paquet npm @alheimsins/b5-johnson-120-ipip-neo-pi-r (licence MIT), adapté. S = 4 items par trait [texte, sens +1/-1]. PAIRS = [traitA, indexItemA, traitB, indexItemB].",
+  "items": {
+    "aff": [
+      ["J'aime prendre en charge",1],
+      ["J'essaie de diriger les autres",1],
+      ["Je prends le contrôle des choses",1],
+      ["J'attends que les autres prennent les devants",-1]
+    ],
+    "amb": [
+      ["Je travaille dur",1],
+      ["Je fais plus que ce que l'on attend de moi",1],
+      ["Je fais juste assez de travail pour m'en sortir",-1],
+      ["Je mets peu de temps et d'efforts dans mon travail",-1]
+    ],
+    "ene": [
+      ["Je suis toujours occupé·e",1],
+      ["Je suis toujours en mouvement",1],
+      ["Je fais beaucoup de choses pendant mon temps libre",1],
+      ["J'aime prendre les choses tranquillement",-1]
+    ],
+    "soc": [
+      ["J'adore les grandes soirées",1],
+      ["Je parle à beaucoup de monde lors des soirées",1],
+      ["Je préfère être seul·e",-1],
+      ["J'évite les foules",-1]
+    ],
+    "con": [
+      ["Je fais confiance aux autres",1],
+      ["Je crois que les autres ont de bonnes intentions",1],
+      ["J'ai confiance en ce que les gens disent",1],
+      ["Je ne fais pas confiance aux autres",-1]
+    ],
+    "bie": [
+      ["J'adore aider les autres",1],
+      ["Je me préoccupe des autres",1],
+      ["Les sentiments des autres me laissent indifférent·e",-1],
+      ["Je ne prends pas de temps pour les autres",-1]
+    ],
+    "coo": [
+      ["J'aime bien une bonne dispute",-1],
+      ["Je crie après les gens",-1],
+      ["J'insulte les gens",-1],
+      ["Je m'en prends aux autres",-1]
+    ],
+    "mod": [
+      ["Je pense être meilleur·e que les autres",-1],
+      ["J'ai une très grande estime de moi-même",-1],
+      ["J'ai une très bonne opinion de moi-même",-1],
+      ["Je me vante de mes vertus",-1]
+    ],
+    "ima": [
+      ["J'ai une imagination débordante",1],
+      ["J'aime me perdre dans mes idées",1],
+      ["J'adore rêvasser",1],
+      ["J'aime me perdre dans mes pensées",1]
+    ],
+    "cur": [
+      ["J'adore lire des documents stimulants",1],
+      ["J'évite les discussions philosophiques",-1],
+      ["J'ai des difficultés à comprendre les idées abstraites",-1],
+      ["Les discussions théoriques ne m'intéressent pas",-1]
+    ],
+    "cha": [
+      ["Je préfère la variété à la routine",1],
+      ["Je préfère m'en tenir aux choses connues",-1],
+      ["Je n'aime pas les changements",-1],
+      ["Je suis attaché aux méthodes conventionnelles",-1]
+    ],
+    "est": [
+      ["Je crois en l'importance de l'art",1],
+      ["Je vois une beauté dans les choses que d'autres pourraient ne pas remarquer",1],
+      ["Je n'aime pas la poésie",-1],
+      ["Je n'aime pas visiter les musées d'art",-1]
+    ],
+    "org": [
+      ["J'aime faire du rangement",1],
+      ["J'oublie souvent de remettre les choses à leur place",-1],
+      ["Je laisse mon espace de travail en désordre",-1],
+      ["Je laisse traîner les choses",-1]
+    ],
+    "fia": [
+      ["Je tiens mes promesses",1],
+      ["Je dis la vérité",1],
+      ["J'enfreins les règles",-1],
+      ["Je ne tiens pas mes promesses",-1]
+    ],
+    "per": [
+      ["Je suis toujours préparé·e",1],
+      ["Je réalise mes objectifs",1],
+      ["Je perds mon temps",-1],
+      ["J'ai de la difficulté à commencer les tâches",-1]
+    ],
+    "pru": [
+      ["Je me lance dans des choses sans réfléchir",-1],
+      ["Je prends des décisions impulsives",-1],
+      ["Je me précipite dans l'action",-1],
+      ["J'agis sans penser",-1]
+    ],
+    "ser": [
+      ["Je m'inquiète à propos de choses",-1],
+      ["Je crains le pire",-1],
+      ["J'ai peur de beaucoup de choses",-1],
+      ["Je stresse facilement",-1]
+    ],
+    "mai": [
+      ["Je me mets en colère facilement",-1],
+      ["Je suis irritable facilement",-1],
+      ["Je perds patience",-1],
+      ["Je ne m'agace pas facilement",1]
+    ],
+    "ass": [
+      ["J'éprouve de la difficulté à aborder les autres",-1],
+      ["J'ai peur d'attirer l'attention",-1],
+      ["Je me sens seulement à l'aise avec mes amis",-1],
+      ["Les situations sociales difficiles ne me dérangent pas",1]
+    ],
+    "res": [
+      ["Je panique facilement",-1],
+      ["Je me sens dépassé·e par les événements",-1],
+      ["Je me sens incapable de gérer les choses",-1],
+      ["Je demeure calme sous pression",1]
+    ]
+  },
+  "paires": [
+    ["mod",1,"ser",1],
+    ["pru",3,"ene",3],
+    ["ima",0,"bie",0],
+    ["ser",0,"coo",0],
+    ["coo",1,"ass",1],
+    ["ene",2,"est",1],
+    ["amb",1,"con",1],
+    ["est",2,"ser",2],
+    ["cha",2,"ser",2],
+    ["fia",2,"cur",2],
+    ["ima",3,"mai",3],
+    ["soc",1,"bie",1],
+    ["soc",2,"mod",2],
+    ["ima",1,"con",2],
+    ["mai",0,"ene",0],
+    ["est",0,"soc",0],
+    ["bie",2,"ass",2],
+    ["pru",2,"bie",2],
+    ["per",1,"con",1],
+    ["ima",2,"aff",2],
+    ["org",2,"ser",1],
+    ["coo",2,"soc",2],
+    ["fia",2,"mai",2],
+    ["con",2,"aff",2],
+    ["ene",1,"bie",1],
+    ["ima",2,"ene",2],
+    ["cur",3,"ser",3],
+    ["coo",3,"aff",3],
+    ["con",3,"est",3],
+    ["cha",3,"res",3],
+    ["ima",1,"amb",1],
+    ["pru",2,"cha",2],
+    ["res",1,"cur",1],
+    ["est",1,"aff",1],
+    ["org",0,"aff",0],
+    ["soc",1,"per",1],
+    ["pru",0,"res",0],
+    ["amb",2,"per",2],
+    ["per",2,"cur",2],
+    ["est",0,"aff",0],
+    ["amb",0,"fia",0],
+    ["con",0,"cha",0],
+    ["org",2,"mai",2],
+    ["ima",0,"org",0],
+    ["bie",0,"per",0],
+    ["cha",1,"org",1],
+    ["ser",0,"per",0],
+    ["mod",3,"ass",3],
+    ["coo",2,"res",2],
+    ["fia",1,"aff",1],
+    ["org",3,"bie",3],
+    ["org",1,"mai",1],
+    ["fia",1,"ene",1],
+    ["ass",0,"pru",0],
+    ["res",2,"mod",2],
+    ["est",2,"ass",2],
+    ["mai",0,"coo",0],
+    ["amb",0,"cur",0],
+    ["mai",1,"cur",1],
+    ["soc",3,"fia",3],
+    ["ass",1,"pru",1],
+    ["fia",0,"cha",0],
+    ["per",3,"amb",3],
+    ["mod",0,"ass",0],
+    ["pru",1,"mod",1],
+    ["ene",0,"con",0],
+    ["mod",0,"res",0],
+    ["coo",1,"cha",1],
+    ["amb",2,"res",1],
+    ["soc",0,"cur",0]
+  ]
+}

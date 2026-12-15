@@ -1,0 +1,165 @@
+{
+  "poles": [
+    {
+      "n": "Réfléchir",
+      "c": "#7a6ff0",
+      "d": "Comprendre, concevoir, anticiper"
+    },
+    {
+      "n": "Agir",
+      "c": "#fc8902",
+      "d": "Produire, organiser, entreprendre"
+    },
+    {
+      "n": "Interagir",
+      "c": "#26c2b7",
+      "d": "Accompagner, convaincre, coopérer"
+    }
+  ],
+  "activites": [
+    {
+      "n": "Analyser",
+      "p": 0,
+      "ids": ["ana","apr"],
+      "d": "Étudier, diagnostiquer, comprendre en profondeur."
+    },
+    {
+      "n": "Concevoir",
+      "p": 0,
+      "ids": ["cre","var"],
+      "d": "Imaginer, inventer, créer des solutions."
+    },
+    {
+      "n": "Planifier",
+      "p": 0,
+      "ids": ["str","ana"],
+      "d": "Anticiper, organiser les étapes, prévoir."
+    },
+    {
+      "n": "Produire",
+      "p": 1,
+      "ids": ["res","act"],
+      "d": "Réaliser, livrer, obtenir des résultats tangibles."
+    },
+    {
+      "n": "Organiser",
+      "p": 1,
+      "ids": ["str","sec"],
+      "d": "Structurer, fiabiliser, faire fonctionner."
+    },
+    {
+      "n": "Entreprendre",
+      "p": 1,
+      "ids": ["def","aut","rei"],
+      "d": "Lancer, prendre des initiatives, relever des défis."
+    },
+    {
+      "n": "Accompagner",
+      "p": 2,
+      "ids": ["rel","uti"],
+      "d": "Écouter, conseiller, aider à progresser."
+    },
+    {
+      "n": "Convaincre",
+      "p": 2,
+      "ids": ["inf","rel","rei"],
+      "d": "Négocier, influencer, entraîner."
+    },
+    {
+      "n": "Coopérer",
+      "p": 2,
+      "ids": ["col","app"],
+      "d": "Construire à plusieurs, fédérer."
+    }
+  ],
+  "styles_management": [
+    {
+      "n": "Délégatif",
+      "ids": [
+        ["aut",1],
+        ["inf",1],
+        ["str",-1]
+      ],
+      "d": "Fixe le cap et les résultats attendus, puis laisse de la latitude sur la manière.",
+      "x": ["Confier des missions entières","Faire des points espacés, centrés sur les résultats","Laisser choisir les méthodes"]
+    },
+    {
+      "n": "Cadrant",
+      "ids": [
+        ["str",1],
+        ["sec",1]
+      ],
+      "d": "Donne des objectifs précis, des priorités claires et de la visibilité.",
+      "x": ["Clarifier les attentes et les priorités","Annoncer les changements à l'avance","Fournir des procédures et des repères"]
+    },
+    {
+      "n": "Participatif",
+      "ids": [
+        ["col",1],
+        ["app",1]
+      ],
+      "d": "Associe aux décisions et fait vivre le collectif.",
+      "x": ["Associer aux décisions","Organiser des temps d'équipe","Valoriser les réussites collectives"]
+    },
+    {
+      "n": "Formateur",
+      "ids": [
+        ["apr",1],
+        ["rec",1]
+      ],
+      "d": "Donne des retours réguliers et des occasions d'apprendre.",
+      "x": ["Faire des retours fréquents et précis","Proposer des formations","Fixer des objectifs de progression"]
+    },
+    {
+      "n": "Stimulant",
+      "ids": [
+        ["def",1],
+        ["rei",1],
+        ["gai",1]
+      ],
+      "d": "Fixe des objectifs ambitieux, mesure et célèbre les victoires.",
+      "x": ["Fixer des objectifs exigeants","Mesurer et partager les résultats","Récompenser la performance"]
+    },
+    {
+      "n": "Inspirant",
+      "ids": [
+        ["uti",1],
+        ["eth",1]
+      ],
+      "d": "Explique le pourquoi et relie chaque mission à son impact.",
+      "x": ["Expliquer le sens des décisions","Montrer l'impact du travail","Incarner des valeurs claires"]
+    }
+  ],
+  "culture": [
+    {
+      "n": "Souplesse",
+      "ids": ["aut","var","cre"],
+      "d": "Une organisation agile, qui laisse place à l'initiative et à l'expérimentation."
+    },
+    {
+      "n": "Coopération",
+      "ids": ["col","app"],
+      "d": "Une culture d'équipe, où l'on construit et décide ensemble."
+    },
+    {
+      "n": "Performance",
+      "ids": ["rei","res","gai"],
+      "d": "Une culture du résultat, où l'on mesure et récompense l'atteinte des objectifs."
+    },
+    {
+      "n": "Bienveillance",
+      "ids": ["rel","equ","uti"],
+      "d": "Une culture attentive aux personnes, à leur équilibre et à leur bien-être."
+    },
+    {
+      "n": "Méthode",
+      "ids": ["str","sec"],
+      "d": "Une organisation structurée, stable, aux règles claires."
+    },
+    {
+      "n": "Émulation",
+      "ids": ["def","inf","act"],
+      "d": "Un environnement exigeant et rapide, qui pousse à se dépasser."
+    }
+  ]
+}

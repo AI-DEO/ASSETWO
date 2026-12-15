@@ -1,0 +1,31 @@
+{
+  "_note": "Textes du rapport de raisonnement. approche = façon d agir (matrice rapidité x précision), apprentissage = style d apprentissage (matrice rythme x complexité). n = noms, p = portrait, c = comportements, x = vigilances, t = conseils.",
+  "approche": {
+    "n": ["Approche éclair","Approche intuitive","Approche méthodique","Approche prudente"],
+    "p": ["{P} va vite et juste : {il} repère rapidement la logique d'un problème et s'y fie à bon escient.","{P} répond vite et se fie à sa première impression, au prix de quelques erreurs.","{P} prend le temps d'analyser avant de répondre, ce qui lui assure une bonne fiabilité.","{P} avance pas à pas et a besoin de temps pour trouver ses repères face à un problème nouveau."],
+    "c": [
+      ["Comprend vite les situations nouvelles","Décide rapidement avec un bon niveau de fiabilité","Garde de l'aisance sous la pression du temps"],
+      ["Réagit rapidement face à l'imprévu","Ose proposer une réponse sans attendre","Avance même avec une information incomplète"],
+      ["Vérifie ses hypothèses avant de conclure","Produit un travail fiable","Analyse les problèmes en profondeur"],
+      ["Prend le temps de comprendre avant d'agir","Évite les décisions hâtives","Progresse avec des exemples et de la méthode"]
+    ],
+    "x": [
+      ["Peut s'impatienter face aux personnes plus lentes","Peut sous-estimer les détails d'un dossier"],
+      ["Peut conclure trop vite et laisser passer des erreurs","Gagne à se relire sur les sujets à fort enjeu"],
+      ["Peut manquer de temps dans l'urgence","Peut chercher une certitude que la situation n'offre pas"],
+      ["Peut être mis en difficulté par l'urgence","A besoin de consignes claires et d'exemples"]
+    ]
+  },
+  "apprentissage": {
+    "n": ["Apprentissage autonome","Apprentissage par l'action","Apprentissage par la compréhension","Apprentissage guidé"],
+    "p": ["{P} assimile vite des notions complexes et peut apprendre en autonomie, à partir de documents ou de situations nouvelles.","{P} apprend en faisant : des mises en situation courtes et concrètes lui conviennent mieux que la théorie.","{P} apprend en profondeur : {il} a besoin de comprendre la logique d'ensemble et de prendre le temps d'approfondir.","{P} apprend mieux avec un accompagnement : des étapes progressives, des exemples et de la répétition."],
+    "t": [
+      ["Lui confier des sujets nouveaux à défricher","Proposer des ressources en autonomie","Lui donner des responsabilités d'expertise"],
+      ["Privilégier les mises en pratique et les cas réels","Formats courts, retours immédiats","Apprendre avec un pair expérimenté"],
+      ["Expliquer le pourquoi avant le comment","Prévoir du temps pour approfondir","Proposer des supports écrits structurés"],
+      ["Découper les apprentissages en étapes","Montrer des exemples, puis faire faire","Prévoir des points de suivi réguliers"]
+    ]
+  },
+  "repartition_notes": [2,4,9,15,20,20,15,9,4,2],
+  "difficulte_niveaux": [-2,-1,0,1,2]
+}

@@ -1,0 +1,62 @@
+{
+  "_note": "Données de l espace candidat (profil croisé). leviers_par_talent : leviers de motivation associés à chacun des 15 talents (axe Envie). zones : 4 quadrants de la grille 10x10. textes_niveaux_talents : phrases des 5 niveaux. management_adopte : 6 styles de management adoptés calculés depuis la personnalité ([trait, trait, trait ou -1 = 11 - org]). decision / apprentissage : textes des cartes raisonnement. tags_culture : mots-clés par pôle de culture.",
+  "leviers_par_talent": {
+    "Convaincre": ["inf","rei","rel"],
+    "Diriger": ["inf","def","aut"],
+    "Créer du lien": ["rel","app"],
+    "Écouter et soutenir": ["uti","rel"],
+    "Travailler en équipe": ["col","app"],
+    "Communiquer avec tact": ["rel","eth"],
+    "Imaginer": ["cre","var"],
+    "Analyser": ["ana","apr"],
+    "Anticiper": ["str","ana"],
+    "Entreprendre": ["def","aut","act"],
+    "Organiser": ["str","sec"],
+    "Finaliser": ["res","rei"],
+    "Garder son calme": ["equ","sec"],
+    "Résister à la pression": ["act","def"],
+    "Rebondir": ["var","def"]
+  },
+  "textes_niveaux_talents": ["fait partie des 20 % les plus marqués","plus marqué que chez 60 % des personnes","dans la moyenne, mobilisable si besoin","moins marqué que chez 60 % des personnes","fait partie des 20 % les moins marqués"],
+  "zones": [
+    {
+      "n": "Forces motrices",
+      "c": "#127f78",
+      "d": "Comportements qu'{il} réussit facilement et qui lui donnent de l'énergie : à confier en priorité."
+    },
+    {
+      "n": "Ressources mobilisables",
+      "c": "#2f6fd0",
+      "d": "Comportements qu'{il} réussit facilement mais qui l'enthousiasment peu : utiles ponctuellement, lassants s'ils deviennent le cœur du poste."
+    },
+    {
+      "n": "Leviers de progression",
+      "c": "#c46a00",
+      "d": "Comportements qui lui donnent envie mais demandent un effort : à développer avec un accompagnement."
+    },
+    {
+      "n": "Zones de vigilance",
+      "c": "#b0244f",
+      "d": "Comportements ni naturels ni stimulants : à éviter comme attente principale du poste."
+    }
+  ],
+  "management_adopte": [
+    ["con","ass",-1],
+    ["org","fia","pru"],
+    ["coo","bie","mod"],
+    ["bie","per","cur"],
+    ["amb","ene","aff"],
+    ["ima","soc","cha"]
+  ],
+  "decision": ["{P} décide vite et se fie à son premier jugement. {il} avance sans attendre d'avoir toutes les informations, ce qui est précieux quand il faut trancher dans l'urgence.","{P} décide vite en s'appuyant sur son intuition et sur une lecture globale de la situation. {il} gagne à vérifier les détails sur les sujets à fort enjeu.","{P} prend le temps de comparer les options avant de trancher. Ses décisions sont posées et argumentées, ce qui rassure sur les dossiers complexes.","{P} préfère réunir des garanties avant de décider. {il} limite les erreurs et gagne à se fixer des délais pour ne pas différer."],
+  "apprentissage": ["{P} apprend seul, à son rythme, à partir de documents ou de recherches. Lui donner des ressources et de l'autonomie.","{P} apprend en faisant : essais, mises en situation et retours rapides lui conviennent le mieux.","{P} a besoin de comprendre le pourquoi avant d'appliquer : explications, schémas et logique d'ensemble l'aident à progresser.","{P} progresse mieux avec un accompagnement : étapes claires, exemples et un référent disponible."],
+  "apprentissage_conseils": ["Lui proposer des ressources en libre accès (guides, modules en ligne, documentation) et des objectifs d'apprentissage qu'{il} organise {lui}-même.","Privilégier les mises en situation, le tutorat sur le terrain et les retours immédiats après chaque essai.","Commencer par le sens et la logique d'ensemble, puis illustrer par des cas ; prévoir un temps de questions.","Avancer par étapes courtes, avec des exemples, un référent identifié et des points réguliers."],
+  "tags_culture": {
+    "Souplesse": ["Autonomie","Initiative","Expérimentation"],
+    "Coopération": ["Esprit d'équipe","Décisions partagées","Entraide"],
+    "Performance": ["Objectifs chiffrés","Résultats visibles","Reconnaissance"],
+    "Bienveillance": ["Écoute","Équilibre de vie","Attention aux personnes"],
+    "Méthode": ["Règles claires","Stabilité","Processus"],
+    "Émulation": ["Défis","Rythme soutenu","Dépassement"]
+  }
+}
