@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 import { describe, expect, it } from 'vitest';
 import { NOM_APPLICATION } from '../../src/config/application';
@@ -13,17 +13,19 @@ function afficher(chemin = '/') {
 }
 
 describe('Accueil', () => {
-  it('affiche le titre de démonstration', () => {
+  it('affiche le nom de la démonstration et l’accroche', () => {
     afficher();
-    expect(
-      screen.getByRole('heading', { level: 1, name: `${NOM_APPLICATION} — démonstration` }),
-    ).toBeInTheDocument();
+    expect(screen.getByText(`${NOM_APPLICATION} — démonstration`)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+      'Votre profil, en trois temps.',
+    );
   });
 
   it('affiche les mentions obligatoires de la phase 1', () => {
     afficher();
     expect(screen.getByText('Démonstration — profils fictifs')).toBeInTheDocument();
     expect(screen.getByText('Prototype — scores non étalonnés')).toBeInTheDocument();
+    expect(screen.getByText(/jamais une décision automatique/)).toBeInTheDocument();
   });
 
   it('n’affiche jamais le nom de code du dépôt', () => {
@@ -31,13 +33,35 @@ describe('Accueil', () => {
     expect(container.textContent).not.toMatch(/assetwo/i);
   });
 
-  it('présente les trois tests', () => {
+  it('présente les trois tests dans l’ordre', () => {
     afficher();
     expect(screen.getAllByRole('heading', { level: 3 }).map((h) => h.textContent)).toEqual([
-      'Personnalité',
-      'Motivations',
-      'Raisonnement',
+      'Test 1 : Personnalité',
+      'Test 2 : Motivations',
+      'Test 3 : Raisonnement',
     ]);
+  });
+
+  it('le bouton A+ active le mode grand texte', () => {
+    afficher();
+    const bouton = screen.getByRole('button', { name: 'Agrandir le texte' });
+    expect(bouton).toHaveAttribute('aria-pressed', 'false');
+    fireEvent.click(bouton);
+    expect(bouton).toHaveAttribute('aria-pressed', 'true');
+    expect(document.documentElement).toHaveClass('grand-texte');
+    fireEvent.click(bouton);
+    expect(document.documentElement).not.toHaveClass('grand-texte');
+  });
+});
+
+describe('Page design', () => {
+  it('montre les composants et le choix en duel réagit au clic', () => {
+    afficher('/design');
+    expect(screen.getByRole('heading', { level: 1, name: 'Plein champ' })).toBeInTheDocument();
+    const a = screen.getByRole('button', { name: /Je suis toujours en mouvement/ });
+    fireEvent.click(a);
+    expect(a).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getAllByRole('progressbar')).toHaveLength(2);
   });
 });
 

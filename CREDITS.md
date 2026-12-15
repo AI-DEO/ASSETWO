@@ -6,3 +6,4 @@
 - **Charte graphique** : Réseau Motival (https://www.motival.fr/).
 
 Aucun item, texte, nom ou élément de charte d'un éditeur commercial de tests n'est utilisé.
+- **Polices** : Comfortaa (Johan Aakerlund) et Nunito (Vernon Adams et al.), licence SIL Open Font License 1.1, distribuées par les paquets npm `@fontsource/comfortaa` et `@fontsource/nunito`.
