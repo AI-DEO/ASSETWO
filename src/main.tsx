@@ -8,6 +8,7 @@ import './styles/base.css';
 import './styles/composants.css';
 import './styles/ecrans.css';
 import './styles/candidat.css';
+import './styles/espace.css';
 
 const racine = document.getElementById('racine');
 if (!racine) throw new Error('Élément #racine introuvable dans index.html');

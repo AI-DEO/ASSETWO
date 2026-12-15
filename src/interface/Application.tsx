@@ -5,6 +5,7 @@ import { BandeauDemo } from './composants/BandeauDemo';
 import { FournisseurDonnees } from './contexte/ContexteDonnees';
 import { Accueil } from './ecrans/Accueil';
 import { EcranTest, EntreeCandidat } from './ecrans/candidat/EcranTest';
+import { EspaceCandidat } from './ecrans/candidat/EspaceCandidat';
 import { Identite } from './ecrans/candidat/Identite';
 import { TableauTests } from './ecrans/candidat/TableauTests';
 import { EspaceRecruteur } from './ecrans/recruteur/EspaceRecruteur';
@@ -25,6 +26,7 @@ export function Application({ store }: { store?: DataStore }) {
           <Route path="/candidat/identite" element={<Identite />} />
           <Route path="/candidat/tests" element={<TableauTests />} />
           <Route path="/candidat/test/:test" element={<EcranTest />} />
+          <Route path="/candidat/espace" element={<EspaceCandidat />} />
           <Route path="/recruteur" element={<EspaceRecruteur />} />
           {/* Page de référence du design system : volontairement absente de la navigation. */}
           <Route path="/design" element={<PageDesign />} />
