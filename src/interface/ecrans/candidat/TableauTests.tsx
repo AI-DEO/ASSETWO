@@ -76,6 +76,13 @@ export function TableauTests() {
             );
           })}
         </ol>
+        {etats.some((e) => e.etat === 'terminee') && (
+          <div className="tableau-tests__profil">
+            <Link className="bouton bouton--vert bouton--large" to="/candidat/espace">
+              {lc.voirMonProfil} →
+            </Link>
+          </div>
+        )}
       </section>
     </>
   );

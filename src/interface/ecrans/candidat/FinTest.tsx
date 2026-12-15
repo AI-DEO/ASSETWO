@@ -39,6 +39,9 @@ export function FinTest({ phrases, suivant }: { phrases: string[]; suivant?: Tes
             >
               {lc.retourTableau}
             </LienBouton>
+            <LienBouton vers="/candidat/espace" variante={suivant ? 'tertiaire' : 'vert'}>
+              {lc.voirMonProfil}
+            </LienBouton>
           </div>
         </div>
       </section>

@@ -1,0 +1,43 @@
+{
+  "_note": "Textes de l'espace candidat adressés à la personne (« vous »), rédigés à l'étape 5 à partir des textes à la 3e personne des rapports (mêmes idées). À relire et valider par Motival. styles : 9 portraits dans l'ordre de personnalite/rapports.json > styles. zones : 4 zones de la grille Aisance × Envie. energie : stabilité / équilibre / mouvement. taches : raisonnement 1-3, 4-7, 8-10. decision et apprentissage : dans l'ordre des façons d'agir et des styles d'apprentissage.",
+  "styles": [
+    "Vous avancez vite, tranchez sans détour et aimez ouvrir de nouvelles voies. Votre priorité est le résultat ; vos échanges sont brefs et tournés vers l'action. Pensez à embarquer les autres avec vous.",
+    "Vous entraînez les autres par votre énergie et votre conviction. Le contact vous est facile et votre enthousiasme est communicatif. L'attention aux détails et au suivi peut passer au second plan.",
+    "Vous créez du lien, mettez les personnes en relation et faites vivre le collectif. La qualité des relations compte autant pour vous que les objectifs. Osez parfois trancher quand le consensus tarde.",
+    "Vous écoutez, apaisez et cherchez ce qui rapproche. Votre calme rassure et facilite la coopération. Le changement brutal et le conflit ouvert vous coûtent davantage.",
+    "Vous apportez de la constance et de la sérénité : on sait sur quoi compter avec vous. Les situations très mouvantes vous demandent plus d'efforts d'adaptation.",
+    "Vous examinez les faits, mesurez les risques et visez la justesse. Vos analyses sont fiables et argumentées. Le besoin de certitude peut ralentir certaines décisions.",
+    "Vous mettez de l'ordre, planifiez et sécurisez l'exécution. Votre approche est concrète et tournée vers la qualité. Laissez-vous parfois une place pour l'improvisation.",
+    "Vous conjuguez ambition et méthode pour construire des résultats solides. Avec une même exigence pour vous et pour les autres, vous fixez le cap et vous vous y tenez. La dimension relationnelle mérite parfois plus d'attention.",
+    "Vous ne montrez pas de style dominant : vous ajustez votre comportement aux situations, tantôt moteur, tantôt en soutien. Cette souplesse est un atout, à condition de savoir quand prendre position."
+  ],
+  "zones": [
+    "Ce que vous réussissez facilement et qui vous donne de l'énergie : vos atouts à mettre en avant.",
+    "Ce que vous réussissez facilement mais qui vous enthousiasme peu : utile ponctuellement, lassant si cela devient le cœur de votre poste.",
+    "Ce qui vous donne envie mais vous demande un effort : des pistes à développer, idéalement avec un accompagnement.",
+    "Ce qui n'est ni naturel ni stimulant pour vous : à ne pas viser comme mission principale."
+  ],
+  "energie": [
+    "Vous puisez votre énergie dans la stabilité : un cadre prévisible, des repères solides et un rythme régulier entretiennent votre engagement.",
+    "Vous combinez besoin de repères et goût du mouvement : un cadre clair, ponctué d'occasions de changement, vous convient.",
+    "Vous puisez votre énergie dans le mouvement : la nouveauté, la vitesse et les défis entretiennent votre engagement."
+  ],
+  "taches": [
+    ["Concrètes et bien cadrées", "Des tâches dont la méthode est connue, avec des consignes claires et des exemples."],
+    ["Variées, de complexité moyenne", "Des tâches qui mêlent routine et nouveauté, avec des repères existants à adapter."],
+    ["Complexes et nouvelles", "Les situations inédites, ambiguës ou très techniques, où il faut construire sa propre méthode."]
+  ],
+  "decision": [
+    "Vous décidez vite et vous fiez à votre premier jugement. Vous avancez sans attendre d'avoir toutes les informations, ce qui est précieux quand il faut trancher dans l'urgence.",
+    "Vous décidez vite en vous appuyant sur votre intuition et sur une lecture globale de la situation. Vérifiez les détails sur les sujets à fort enjeu.",
+    "Vous prenez le temps de comparer les options avant de trancher. Vos décisions sont posées et argumentées, ce qui rassure sur les dossiers complexes.",
+    "Vous préférez réunir des garanties avant de décider. Vous limitez les erreurs ; fixez-vous des délais pour ne pas différer."
+  ],
+  "apprentissage": [
+    "Vous apprenez en autonomie, à votre rythme, à partir de documents ou de recherches : des ressources et de l'autonomie vous conviennent.",
+    "Vous apprenez en faisant : essais, mises en situation et retours rapides vous conviennent le mieux.",
+    "Vous avez besoin de comprendre le pourquoi avant d'appliquer : explications, schémas et logique d'ensemble vous aident à progresser.",
+    "Vous progressez mieux avec un accompagnement : des étapes claires, des exemples et un référent disponible."
+  ],
+  "usage": "Ces résultats sont un point de départ pour un échange avec votre consultant Motival, pas un verdict. Ils décrivent des préférences et des tendances, à un moment donné."
+}

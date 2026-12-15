@@ -103,3 +103,22 @@ export function prototypeAdequation(): ProtoAdequation {
   ].join('\n');
   return executer(code);
 }
+
+export interface ProtoProfilCroise {
+  compute(
+    pers: Record<string, number>,
+    moti: Record<string, number> | null,
+  ): Record<string, unknown>;
+}
+export function prototypeProfilCroise(): ProtoProfilCroise {
+  const app = lire('profil-croise/app.js');
+  const code = [
+    lire('profil-croise/prelude.js'),
+    'const PT=PERS.T,MT=MOTI.T;',
+    app.slice(app.indexOf('const ENG='), app.indexOf('const LVC=')),
+    extraire(app, ['MAD', 'avg', 'share', 'compute']),
+    'let st={};',
+    '({compute:(pers,moti)=>{st={pers,moti};return compute()}})',
+  ].join('\n');
+  return executer(code);
+}
