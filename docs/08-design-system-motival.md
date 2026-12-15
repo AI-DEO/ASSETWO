@@ -2,7 +2,10 @@
 
 Relevé le 15/12/2026 sur https://www.motival.fr/ (variables globales du thème Elementor, styles calculés de la page d'accueil, logo). Les valeurs marquées **[Relevé]** viennent du site ; celles marquées **[Dérivé]** sont des déclinaisons proposées pour l'application (contrastes, états, graphiques) et sont à faire valider par Motival.
 
-> À demander à Motival : le logo en SVG ou PNG haute définition, et une éventuelle charte officielle (PDF). En attendant, ne pas redessiner le logo : afficher le texte « Réseau Motival » en Comfortaa gras bleu, avec un emplacement prévu pour le logo (`public/brand/logo.svg`).
+> **Logo** : repris du site (décision de Fred, 15/12/2026), dans `public/brand/` :
+> - `logo-motival.png` : 408 × 404 px, fond transparent (pour l'en-tête et les rapports, sur fond blanc ou bleu très clair) ;
+> - `logo-motival-fond-blanc.png` : 500 × 500 px, original sur fond blanc (couvertures, favicon à dériver).
+> Ne pas redessiner ni recolorer le logo. Sur fond bleu foncé, le poser dans une pastille blanche. Taille minimale à l'écran : 40 px de haut.
 
 ## 1. Identité
 
@@ -37,6 +40,8 @@ Relevé le 15/12/2026 sur https://www.motival.fr/ (variables globales du thème 
 | `--mv-gris-100` | `#F5F6F7` | — | fond d'application, zones neutres |
 | `--mv-gris-200` | `#E3E6E8` | — | bordures, grilles de graphiques |
 | `--mv-gris-400` | `#9AA1A7` | — | éléments inactifs |
+
+Couleurs du logo [Relevé dans l'image] : bleu `#1B5992` et vert `#A0C036`, légèrement différentes des couleurs du thème du site. L'application utilise les couleurs du thème (`#005CA2`, `#96BF0D`) pour l'interface et laisse le logo tel quel ; si Motival préfère aligner l'interface sur le logo, il suffit de changer les deux jetons.
 
 Contrôles : blanc sur `--mv-bleu` = 6,9:1 (AA). Le texte des boutons verts doit être `--mv-texte` (9,4:1), pas blanc.
 

@@ -20,7 +20,7 @@ Ouvre une PR et explique-moi comment activer GitHub Pages dans les paramètres d
 
 ```
 Étape 1 de docs/09-feuille-de-route.md. Implémente le design system décrit dans docs/08-design-system-motival.md :
-jetons CSS, polices hébergées localement (Comfortaa pour les titres, Nunito pour les textes), composants (boutons principal / contour / tertiaire, carte, champ, pastille de niveau, barre de progression, bandeau démo, en-tête avec emplacement du logo), et la page /design qui les montre tous.
+jetons CSS, polices hébergées localement (Comfortaa pour les titres, Nunito pour les textes), composants (boutons principal / contour / tertiaire, carte, champ, pastille de niveau, barre de progression, bandeau démo, en-tête avec le logo de public/brand/), et la page /design qui les montre tous.
 Vérifie les contrastes AA. Fais des captures d'écran mobile (390 px) et bureau (1280 px) et joins-les à la PR.
 ```
 
